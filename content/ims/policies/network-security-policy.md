@@ -615,7 +615,7 @@ Network security incidents include:
 - Firewall or IDS/IPS alerts
 
 **Response:**
-- Incidents reported and handled per SW-ISMS-PRO-002: Incident Management Procedure [TBD]
+- Incidents reported and handled per SW-ISMS-PRO-001: Incident Management Procedure [TBD]
 - Network forensics (logs, traffic captures) preserved
 - Affected systems isolated from network if necessary
 - Vulnerabilities remediated
@@ -735,7 +735,7 @@ Non-compliance creating security risks is treated as a security incident and inv
 - SW-ISMS-POL-003: Acceptable Use Policy
 
 **Procedures:**
-- [TBD - SW-ISMS-PRO-002: Incident Management Procedure]
+- [TBD - SW-ISMS-PRO-001: Incident Management Procedure]
 - SW-IMS-PRO-008: Change Management Procedure
 - [TBD - SW-ISMS-PRO-XXX: Patch Management Procedure]
 - [TBD - SW-ISMS-PRO-XXX: Network Device Configuration Procedure]
@@ -743,7 +743,7 @@ Non-compliance creating security risks is treated as a security incident and inv
 **Guidelines:**
 - [TBD - SW-ISMS-GUI-XXX: VPN Configuration Guideline]
 - [TBD - SW-ISMS-GUI-XXX: Firewall Rule Request Guideline]
-- [TBD - SW-ISMS-GUI-002: Remote Working Security Guideline]
+- [TBD - SW-ISMS-GUI-006: Remote Working Guideline]
 
 **Supporting Documents:**
 - [TBD - Network Architecture Diagram]

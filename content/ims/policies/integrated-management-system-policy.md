@@ -460,19 +460,19 @@ This policy is:
 - SW-ISMS-POL-001: Information Security Policy
 
 **Functional Policies:**
-- SW-ISMS-POL-002: Acceptable Use Policy
-- SW-ISMS-POL-003: Data Protection and Privacy Policy
-- SW-ISMS-POL-004: Access Control Policy
+- SW-ISMS-POL-003: Acceptable Use Policy
+- SW-ISMS-POL-004: Data Protection Policy
+- SW-ISMS-POL-002: Access Control Policy
 - SW-IMS-POL-005: Business Continuity Policy
 - SW-ISMS-POL-006: HR Security Policy
 - SW-ISMS-POL-007: Information Classification Policy
 
 **Core Procedures:**
 - [TBD - SW-IMS-PRO-001: Document Control Procedure]
-- [TBD - SW-IMS-PRO-002: Internal Audit Procedure]
-- [TBD - SW-IMS-PRO-003: Management Review Procedure]
-- [TBD - SW-IMS-PRO-004: Corrective Action Procedure]
-- [TBD - SW-IMS-PRO-005: Risk Management Procedure]
+- [TBD - SW-IMS-PRO-003: Internal Audit Procedure]
+- [TBD - SW-IMS-PRO-004: Management Review Procedure]
+- [TBD - SW-IMS-PRO-005: Nonconformity and Corrective Action Procedure]
+- [TBD - SW-IMS-PRO-002: Risk Assessment Procedure]
 
 **Supporting Documents:**
 - [TBD - IMS Manual]

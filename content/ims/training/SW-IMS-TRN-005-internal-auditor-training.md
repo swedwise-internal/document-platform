@@ -273,7 +273,7 @@ Your audit plan includes:
 
 **Relevant requirements**:
 - ISO 9001 Clause 9.1.2: Customer satisfaction monitoring
-- SW-QMS-PRO-008: Customer Feedback Procedure (requires: collect feedback, analyze trends, report to management)
+- SW-QMS-PRO-002: Customer Feedback and Complaint Handling Procedure (requires: collect feedback, analyze trends, report to management)
 
 **Your task**: Create an audit checklist with at least 4 check points.
 
@@ -794,7 +794,7 @@ However, if this pattern continues, it will escalate to Major NC.
 **Classification**: Minor Nonconformity
 
 **Requirement**:
-SW-IMS-PRO-007 (Competence and Training Procedure) Section 3.1 requires all new hires to complete IMS Awareness training within 30 days of their start date.
+SW-IMS-PRO-012 (Competence and Training Procedure) Section 3.1 requires all new hires to complete IMS Awareness training within 30 days of their start date.
 
 **Evidence**:
 Reviewed training records for 8 new hires in 2024:

@@ -500,10 +500,10 @@ A: Follow the retention schedule in the Document Control Procedure. Classificati
 ## Related Documents
 
 - SW-ISMS-POL-001: Information Security Policy
-- SW-ISMS-PRO-001: Information Security Management Procedure
-- SW-QMS-PRO-001: Document Control Procedure
+- SW-ISMS-POL-001: Information Security Policy
+- SW-IMS-PRO-001: Document Control Procedure
 - SW-ISMS-GUI-003: Clean Desk and Clear Screen Guideline
-- SW-ISMS-PRO-003: Data Protection and Privacy Procedure
+- SW-ISMS-POL-004: Data Protection Policy
 
 ## Document Control
 

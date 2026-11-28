@@ -532,7 +532,7 @@ A: Yes, where available (Windows Hello, Touch ID). Still need a strong password 
 ## Related Documents
 
 - SW-ISMS-POL-001: Information Security Policy
-- SW-ISMS-PRO-002: Access Control Procedure
+- SW-ISMS-PRO-002: Access Management Procedure
 - SW-ISMS-PRO-001: Incident Management Procedure
 - SW-ISMS-GUI-004: Mobile Device Security Guideline
 - SW-ISMS-GUI-006: Remote Working Guideline

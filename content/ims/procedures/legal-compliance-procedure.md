@@ -701,7 +701,7 @@ The **Compliance Obligations Register** (SW-IMS-REG-010, `content/ims/registers/
 - SW-EMS-POL-001: Environmental Management Policy
 - SW-ISMS-POL-001: Information Security Policy
 - [TBD - SW-HR-POL-001: Code of Conduct and Ethics Policy]
-- [TBD - SW-ISMS-POL-003: Data Protection and Privacy Policy]
+- [TBD - SW-ISMS-POL-004: Data Protection Policy]
 
 **Procedures**:
 - SW-IMS-PRO-001: Document Control Procedure

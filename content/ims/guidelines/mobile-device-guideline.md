@@ -724,7 +724,7 @@ A: Only for non-confidential files. For confidential data, use encrypted file sh
 ## Related Documents
 
 - SW-ISMS-POL-001: Information Security Policy
-- SW-ISMS-PRO-002: Access Control Procedure
+- SW-ISMS-PRO-002: Access Management Procedure
 - SW-ISMS-GUI-002: Password and Authentication Guideline
 - SW-ISMS-GUI-003: Clean Desk and Clear Screen Guideline
 - SW-ISMS-GUI-006: Remote Working Guideline

@@ -400,16 +400,16 @@ Employee input is welcome and considered in policy reviews.
 - SW-IMS-POL-001: Integrated Management System Policy
 - SW-ISMS-POL-001: Information Security Policy
 - SW-IMS-POL-005: Business Continuity Policy
-- [TBD - SW-ISMS-POL-002: Acceptable Use Policy]
-- [TBD - SW-ISMS-POL-003: Data Protection and Privacy Policy]
+- [TBD - SW-ISMS-POL-003: Acceptable Use Policy]
+- [TBD - SW-ISMS-POL-004: Data Protection Policy]
 
 **Procedures:**
-- [TBD - SW-ISMS-PRO-002: Incident Management Procedure]
+- [TBD - SW-ISMS-PRO-001: Incident Management Procedure]
 - [TBD - SW-IMS-PRO-007: Business Expense Procedure]
 
 **Guidelines:**
-- [TBD - SW-ISMS-GUI-002: Remote Working Security Guideline]
-- [TBD - SW-ISMS-GUI-003: Password and Authentication Guideline]
+- [TBD - SW-ISMS-GUI-006: Remote Working Guideline]
+- [TBD - SW-ISMS-GUI-002: Password and Authentication Guideline]
 - [TBD - SW-IMS-GUI-002: Home Office Setup and Ergonomics Guideline]
 - [TBD - SW-IMS-GUI-003: Virtual Meeting and Collaboration Best Practices]
 

@@ -856,20 +856,20 @@ Congratulations on joining Swedwise! You're now part of a team committed to maki
 - SW-QMS-POL-001: Quality Policy
 - SW-EMS-POL-001: Environmental Policy
 - SW-ISMS-POL-001: Information Security Policy
-- SW-ISMS-POL-002: Acceptable Use Policy
-- SW-IMS-POL-006: Data Protection Policy
+- SW-ISMS-POL-003: Acceptable Use Policy
+- SW-ISMS-POL-004: Data Protection Policy
 
 **Procedures**:
 - SW-IMS-PRO-012: Competence and Training Procedure
 - SW-IMS-PRO-001: Document Control Procedure
-- SW-IMS-PRO-003: Non-Conformity and Improvement Procedure
+- SW-IMS-PRO-005: Nonconformity and Corrective Action Procedure
 - SW-ISMS-PRO-001: Incident Management Procedure
 
 **Training Modules** (Referenced):
 - SW-IMS-TRN-001: IMS Awareness Training
 - SW-ISMS-TRN-001: Information Security Awareness Training
-- SW-EMS-TRN-002: Environmental Awareness Training
-- SW-QMS-TRN-003: Quality and Customer Focus Training
+- SW-EMS-TRN-001: Environmental Awareness Training
+- SW-QMS-TRN-001: Quality and Customer Focus Training
 - SW-IMS-TRN-004: GDPR and Data Protection Training
 
 **Forms**:

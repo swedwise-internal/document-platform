@@ -270,7 +270,7 @@ Each office shall maintain:
 - Spill response (Environmental Lead or designated person)
 - IT disaster recovery (IT Operations, covered in ISMS procedures)
 
-**Training Records**: Maintained per SW-IMS-PRO-007 (Competence and Training Procedure)
+**Training Records**: Maintained per SW-IMS-PRO-012 (Competence and Training Procedure)
 
 **Responsibility**: Environmental Lead (coordinate), Office Managers (deliver or arrange training)
 

@@ -393,10 +393,10 @@ This policy is:
 - [TBD - SW-IMS-POL-004: Remote Working Policy]
 
 **Procedures:**
-- [TBD - SW-IMS-PRO-001: Business Continuity Planning Procedure]
-- [TBD - SW-IMS-PRO-002: Incident Management Procedure]
+- [TBD - SW-IMS-POL-005: Business Continuity Policy]
+- [TBD - SW-ISMS-PRO-001: Incident Management Procedure]
 - SW-ISMS-PRO-003: Backup and Recovery Procedure
-- [TBD - SW-IMS-PRO-003: Risk Assessment Procedure]
+- [TBD - SW-IMS-PRO-002: Risk Assessment Procedure]
 
 **Plans:**
 - [TBD - Business Continuity Plan (overall)]

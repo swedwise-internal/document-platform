@@ -619,15 +619,15 @@ The annual acknowledgment also confirms that the employee has read, during the p
 - Storskogen Code of Conduct (Uppförandekod), version 2024-11-06, signed by every employee (group policy, CO-075)
 
 **Procedures:**
-- [TBD - SW-ISMS-PRO-002: Incident Management Procedure]
+- [TBD - SW-ISMS-PRO-001: Incident Management Procedure]
 - [TBD - SW-IT-PRO-001: Device Management Procedure]
 - [TBD - SW-HR-PRO-001: Employee Onboarding Procedure]
 - [TBD - SW-HR-PRO-002: Disciplinary Action Procedure]
 
 **Guidelines:**
 - [TBD - SW-ISMS-GUI-001: Information Classification Guideline]
-- [TBD - SW-ISMS-GUI-002: Remote Working Security Guideline]
-- [TBD - SW-ISMS-GUI-003: Password and Authentication Guideline]
+- [TBD - SW-ISMS-GUI-006: Remote Working Guideline]
+- [TBD - SW-ISMS-GUI-002: Password and Authentication Guideline]
 - [TBD - SW-ISMS-GUI-005: Email Security Guideline]
 - [TBD - SW-ISMS-GUI-006: Social Media Guideline]
 

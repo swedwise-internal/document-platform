@@ -449,11 +449,10 @@ For each **nonconformity**, the auditee must:
    - Example: "Provide screenshot of HRIS showing all staff training status; conduct spot-check in 3 months."
 
 **Timeline**:
-- **Major nonconformities**: Corrective action plan within **2 weeks**; implementation within **30 days** (or as agreed)
-- **Minor nonconformities**: Corrective action plan within **4 weeks**; implementation within **60 days**
+- The times in SW-IMS-PRO-005 section 5.1 apply: **critical** plan within 2 days; **major** plan within **1 week**, implementation within **30 days**; **minor** plan within **2 weeks**, implementation within **60 days**
 - Extensions may be granted by IMS Owner if justified
 
-**Template**: Use SW-IMS-FRM-005 Corrective Action Request (CAR) form
+**Template**: Use SW-IMS-FRM-003 Corrective Action Request (CAR) Form
 
 ### 11.2 Observations Follow-Up
 
@@ -536,7 +535,7 @@ If corrective actions are not completed within agreed timelines or are repeatedl
 - **SW-IMS-PRO-002** - Risk Assessment Procedure
 - **SW-IMS-PRO-004** - Management Review Procedure
 - **SW-IMS-PRO-005** - Nonconformity and Corrective Action Procedure
-- **SW-IMS-FRM-005** - Corrective Action Request (CAR) Form
+- **SW-IMS-FRM-003** - Corrective Action Request (CAR) Form (CAR) Form
 - **ISO 19011:2018** - Guidelines for auditing management systems
 
 ## 16. Continuous Improvement

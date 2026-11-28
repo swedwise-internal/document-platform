@@ -627,7 +627,7 @@ Review and update this procedure:
 **Policies:**
 - SW-ISMS-POL-001: Information Security Policy
 - SW-IMS-POL-001: Integrated Management System Policy
-- [TBD - SW-ISMS-POL-003: Data Protection and Privacy Policy]
+- [TBD - SW-ISMS-POL-004: Data Protection Policy]
 
 **Procedures:**
 - SW-IMS-PRO-001: Document Control Procedure
@@ -641,7 +641,7 @@ Review and update this procedure:
 - [TBD - SW-ISMS-GUI-002: Incident Reporting Quick Guide]
 
 **Forms:**
-- [TBD - SW-ISMS-FRM-001: Incident Report Form]
+- [TBD - SW-ISMS-FRM-002: Security Incident Report Form]
 - [TBD - SW-ISMS-FRM-002: Post-Incident Review Template]
 - [TBD - GDPR Personal Data Breach Notification Form]
 

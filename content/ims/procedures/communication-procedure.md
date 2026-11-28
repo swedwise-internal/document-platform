@@ -634,8 +634,8 @@ Current tools (update as platforms change):
 - **SW-IMS-POL-001** - Integrated Management System Policy
 - **SW-ISMS-POL-001** - Information Security Policy
 - **SW-IMS-PRO-001** - Document Control Procedure
-- **SW-IMS-PRO-003** - Incident Management Procedure
-- **SW-IMS-PRO-005** - Management Review Procedure
+- **SW-ISMS-PRO-001** - Incident Management Procedure
+- **SW-IMS-PRO-004** - Management Review Procedure
 - **SW-IMS-PRO-012 - Competence and Training Procedure
 - **SW-IMS-FRM-002** - Improvement Suggestion Form
 - **SW-IMS-FRM-010** - Communication Plan Template

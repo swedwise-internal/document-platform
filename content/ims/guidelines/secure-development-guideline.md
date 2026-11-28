@@ -900,10 +900,10 @@ A: Don't deploy. Fix the issue first. Security cannot be compromised for deadlin
 ## Related Documents
 
 - SW-ISMS-POL-001: Information Security Policy
-- SW-ISMS-PRO-001: Information Security Management Procedure
+- SW-ISMS-POL-001: Information Security Policy
 - SW-ISMS-GUI-001: Information Classification Guideline
 - SW-ISMS-GUI-002: Password and Authentication Guideline
-- SW-QMS-PRO-002: Change Management Procedure
+- SW-IMS-PRO-008: Change Management Procedure
 - SW-ISMS-PRO-001: Incident Management Procedure
 
 ## External Resources

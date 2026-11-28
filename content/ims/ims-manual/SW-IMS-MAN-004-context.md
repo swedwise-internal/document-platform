@@ -691,7 +691,7 @@ Processes that provide direction, governance, oversight, monitoring and improvem
 | **Legal and other requirements** | COO (IMS Owner) | Know the laws and other requirements the company must meet, and evaluate compliance | SW-IMS-PRO-013 |
 | **Communication** | CEO (proposed; Management Team in 1.0) | Internal and external communication about the management system | SW-IMS-PRO-007, SW-IMS-FRM-010 |
 | **Monitoring and measurement** | COO (IMS Owner); contributors Head of PMO & Continuous Improvement, CFO | Track the KPIs and collect performance data | SW-IMS-PRO-006 |
-| **Internal audit** | COO (IMS Owner) | Verify that the management system conforms and is effective | SW-IMS-PRO-003, SW-IMS-TRN-005 |
+| **Internal audit** | COO (IMS Owner) | Verify that the management system conforms and is effective | SW-IMS-PRO-003, SW-IMS-TRN-007 |
 | **Nonconformity and corrective action** | COO (IMS Owner) | Handle nonconformities, find the root cause and prevent recurrence | SW-IMS-PRO-005, SW-IMS-FRM-003 (SW-IMS-PRO-009 superseded by SW-IMS-PRO-005 — proposal 2026-10-29, for the owner's check) |
 | **Continual improvement** | Head of PMO & Continuous Improvement | Collect and carry out improvements | SW-IMS-PRO-010, SW-IMS-FRM-002 |
 

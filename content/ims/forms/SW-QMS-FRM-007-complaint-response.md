@@ -483,7 +483,7 @@ Sincerely,
 
 **Related Documents**:
 - SW-QMS-FRM-006: Complaint Register
-- SW-QMS-PRO-005: Customer Feedback and Complaints Procedure
+- SW-QMS-PRO-002: Customer Feedback and Complaint Handling Procedure
 
 ---
 

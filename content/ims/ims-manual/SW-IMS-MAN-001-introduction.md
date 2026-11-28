@@ -234,7 +234,7 @@ Level 1: IMS Manual (this document)
 Level 2: Policies
            |
            ├─ High-level statements of intent
-           ├─ Examples: SW-IMS-POL-001 (IMS Policy), SW-ISMS-POL-002 (Information Security Policy)
+           ├─ Examples: SW-IMS-POL-001 (IMS Policy), SW-ISMS-POL-001 (Information Security Policy)
            |
 Level 3: Procedures
            |

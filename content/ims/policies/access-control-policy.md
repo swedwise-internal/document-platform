@@ -239,7 +239,7 @@ All remote access to Swedwise systems requires:
 - Use of corporate VPN or approved secure remote access solution
 - Multi-factor authentication (mandatory for every account reachable from the internet, see 5.2)
 - Company-managed device with current security controls (antivirus, encryption, patching)
-- Compliance with SW-ISMS-GUI-002: Remote Working Security Guideline [TBD]
+- Compliance with SW-ISMS-GUI-006: Remote Working Guideline [TBD]
 
 **Prohibited Remote Access Methods:**
 - Direct RDP/SSH exposed to internet without VPN
@@ -473,15 +473,15 @@ Severity of consequences depends on:
 - SW-ISMS-POL-004: Data Protection Policy
 
 **Procedures:**
-- [TBD - SW-ISMS-PRO-001: User Access Management Procedure]
-- [TBD - SW-ISMS-PRO-002: Incident Management Procedure]
+- [TBD - SW-ISMS-PRO-002: Access Management Procedure]
+- [TBD - SW-ISMS-PRO-001: Incident Management Procedure]
 - [TBD - SW-ISMS-PRO-006: Offboarding Procedure]
 - [TBD - SW-HR-PRO-001: Employee Onboarding Procedure]
 
 **Guidelines:**
-- [TBD - SW-ISMS-GUI-003: Password and Authentication Guideline]
-- [TBD - SW-ISMS-GUI-002: Remote Working Security Guideline]
-- [TBD - SW-ISMS-GUI-004: Clear Desk and Clear Screen Guideline]
+- [TBD - SW-ISMS-GUI-002: Password and Authentication Guideline]
+- [TBD - SW-ISMS-GUI-006: Remote Working Guideline]
+- [TBD - SW-ISMS-GUI-003: Clean Desk and Clear Screen Guideline]
 
 **Supporting Documents:**
 - [TBD - Role-Based Access Matrix]

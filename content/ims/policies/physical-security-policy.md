@@ -271,7 +271,7 @@ All staff must:
 ### 6.1 Remote Working and Home Offices
 
 Staff working from home must:
-- Follow SW-ISMS-GUI-002: Remote Working Security Guideline [TBD]
+- Follow SW-ISMS-GUI-006: Remote Working Guideline [TBD]
 - Ensure family members or visitors cannot access Swedwise equipment or information
 - Position screens away from windows and external view
 - Lock equipment and documents when not present
@@ -440,7 +440,7 @@ Physical security incidents must be reported immediately:
 
 ### 9.2 Incident Response
 
-Physical security incidents are handled per SW-ISMS-PRO-002: Incident Management Procedure [TBD]:
+Physical security incidents are handled per SW-ISMS-PRO-001: Incident Management Procedure [TBD]:
 
 1. **Immediate Response:** Contain incident, protect people and assets
 2. **Assessment:** Determine scope and impact
@@ -587,13 +587,13 @@ Severity depends on:
 - SW-ISMS-POL-010: Network Security Policy
 
 **Procedures:**
-- [TBD - SW-ISMS-PRO-002: Incident Management Procedure]
+- [TBD - SW-ISMS-PRO-001: Incident Management Procedure]
 - [TBD - SW-ISMS-PRO-XXX: Secure Disposal Procedure]
 - [TBD - SW-ISMS-PRO-XXX: Asset Management Procedure]
 
 **Guidelines:**
-- [TBD - SW-ISMS-GUI-002: Remote Working Security Guideline]
-- [TBD - SW-ISMS-GUI-004: Clear Desk and Clear Screen Guideline]
+- [TBD - SW-ISMS-GUI-006: Remote Working Guideline]
+- [TBD - SW-ISMS-GUI-003: Clean Desk and Clear Screen Guideline]
 
 **Supporting Documents:**
 - [TBD - Asset Inventory]

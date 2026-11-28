@@ -672,13 +672,13 @@ Training effectiveness measured through:
 - **SW-ISMS-POL-001** - Information Security Policy
 - **SW-IMS-PRO-001** - Document Control Procedure
 - **SW-IMS-PRO-002** - Risk Assessment Procedure
-- **SW-IMS-PRO-005** - Management Review Procedure
+- **SW-IMS-PRO-004** - Management Review Procedure
 - **SW-IMS-FRM-007** - Training Request Form
 - **SW-IMS-FRM-008** - Competence Assessment Form
 - **SW-IMS-FRM-009** - Training Evaluation Survey
-- **SW-IMS-TRN-001** - Information Security Awareness Training
-- **SW-IMS-TRN-002** - Environmental Awareness Training
-- **SW-IMS-TRN-003** - Quality and Customer Focus Training
+- **SW-ISMS-TRN-001** - Information Security Awareness Training
+- **SW-EMS-TRN-001** - Environmental Awareness Training
+- **SW-QMS-TRN-001** - Quality and Customer Focus Training
 - **SW-IMS-TRN-004** - GDPR and Data Protection Training
 
 ## 16. Continuous Improvement

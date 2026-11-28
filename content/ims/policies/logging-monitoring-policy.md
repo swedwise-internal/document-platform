@@ -839,7 +839,7 @@ Tampering with logs or disabling monitoring is a serious violation and may resul
 - SW-ISMS-POL-003: Acceptable Use Policy
 
 **Procedures:**
-- [TBD - SW-ISMS-PRO-002: Incident Management Procedure]
+- [TBD - SW-ISMS-PRO-001: Incident Management Procedure]
 - [TBD - SW-ISMS-PRO-XXX: Log Review Procedure]
 - [TBD - SW-ISMS-PRO-XXX: Security Monitoring Procedure]
 - [TBD - SW-ISMS-PRO-XXX: Backup and Recovery Procedure]

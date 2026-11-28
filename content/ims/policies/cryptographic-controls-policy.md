@@ -629,7 +629,7 @@ Non-compliance with encryption requirements for customer data is treated as a cr
 - SW-ISMS-POL-010: Network Security Policy
 
 **Procedures:**
-- [TBD - SW-ISMS-PRO-002: Incident Management Procedure]
+- [TBD - SW-ISMS-PRO-001: Incident Management Procedure]
 - [TBD - SW-ISMS-PRO-XXX: Key Management Procedure]
 - [TBD - SW-ISMS-PRO-XXX: Certificate Management Procedure]
 - [TBD - SW-ISMS-PRO-XXX: Secure Disposal Procedure]

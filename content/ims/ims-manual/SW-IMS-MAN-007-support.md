@@ -1307,9 +1307,9 @@ Documented information retained per requirements:
 - **SW-IMS-PRO-012** - Competence and Training Procedure
 - **SW-ISMS-POL-007** - Information Classification Policy
 - **SW-IMS-REG-002** - Document Register
-- **SW-IMS-TRN-001** - Information Security Awareness Training
-- **SW-IMS-TRN-002** - Environmental Awareness Training
-- **SW-IMS-TRN-003** - Quality and Customer Focus Training
+- **SW-ISMS-TRN-001** - Information Security Awareness Training
+- **SW-EMS-TRN-001** - Environmental Awareness Training
+- **SW-QMS-TRN-001** - Quality and Customer Focus Training
 - **SW-IMS-TRN-004** - GDPR and Data Protection Training
 
 ## Review and Maintenance

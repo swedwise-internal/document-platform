@@ -243,7 +243,7 @@ Contents:
 - Customer and supplier notifications
 
 **Non-Compliance Response**:
-- Non-conformities identified and managed per SW-IMS-PRO-006 (Non-Conformity and Corrective Action)
+- Non-conformities identified and managed per SW-IMS-PRO-005 (Nonconformity and Corrective Action Procedure)
 - Root cause analysis and corrective action
 - Management notification for significant compliance breaches
 - Regulatory reporting if required (e.g., GDPR breach notification)
@@ -662,13 +662,13 @@ Certain changes must be communicated to ISO certification body:
 - **SW-IMS-POL-001** - Integrated Management System Policy
 - **SW-IMS-PRO-002** - Risk Assessment Procedure
 - **SW-IMS-PRO-011** - Context and Interested Parties Procedure
-- **SW-IMS-PRO-006** - Non-Conformity and Corrective Action Procedure
+- **SW-IMS-PRO-005** - Nonconformity and Corrective Action Procedure
 - **SW-IMS-PRO-008** - Change Management Procedure
 - **SW-ISMS-POL-007** - Information Classification Policy
 - **SW-IMS-REG-001** - Integrated Risk Register
 - **SW-IMS-REG-010** - Compliance Obligations Register
 - **SW-IMS-REG-008** - KPI Register (section 3: IMS objectives)
-- **SW-ISMS-REG-001** - Statement of Applicability (ISO 27001 Annex A Controls)
+- **SW-ISMS-SOA-001** - Statement of Applicability (ISO 27001 Annex A Controls)
 - **SW-EMS-REG-001** - Environmental Aspects Register
 
 ## Review and Maintenance

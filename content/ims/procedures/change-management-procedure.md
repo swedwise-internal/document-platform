@@ -720,7 +720,7 @@ For SaaS platforms serving multiple customers:
 - **SW-ISMS-POL-001** - Information Security Policy
 - **SW-IMS-PRO-001** - Document Control Procedure
 - **SW-IMS-PRO-002** - Risk Assessment Procedure
-- **SW-IMS-PRO-003** - Incident Management Procedure
+- **SW-ISMS-PRO-001** - Incident Management Procedure
 - **SW-IMS-PRO-007** - Communication Procedure
 - **SW-IMS-FRM-011** - Change Request Form
 - **SW-IMS-FRM-012** - Change Impact and Risk Assessment Template

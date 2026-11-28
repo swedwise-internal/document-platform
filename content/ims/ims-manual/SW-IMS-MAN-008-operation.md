@@ -67,7 +67,7 @@ Swedwise plans, implements, and controls processes needed to meet requirements f
 **Process controls documented in**:
 - SW-QMS-PRO-001: Service Delivery Procedure
 - SW-IMS-PRO-008: Change Management Procedure
-- SW-IMS-POL-002: Supplier Management Policy
+- SW-IMS-POL-003: Supplier Management Policy
 - Specific operational procedures for each process
 
 ### 8.1.3 Outsourced Processes
@@ -88,7 +88,7 @@ Swedwise outsources certain processes while maintaining accountability:
 - Supplier agreements specify requirements (quality, environmental, security)
 - Regular monitoring and review of supplier performance
 - Verification that outsourced processes meet requirements
-- See SW-IMS-POL-002 (Supplier Management Policy) and SW-ISMS-PRO-008 (Supplier Security Assessment Procedure)
+- See SW-IMS-POL-003 (Supplier Management Policy) and SW-ISMS-PRO-008 (Supplier Security Assessment Procedure)
 
 ### 8.1.4 Operational Criteria and Control
 
@@ -303,7 +303,7 @@ Swedwise ensures that externally provided processes, products, and services conf
 3. **Outsourced processes** (e.g., payroll, infrastructure operations)
 
 **Control requirements detailed in**:
-- SW-IMS-POL-002: Supplier Management Policy
+- SW-IMS-POL-003: Supplier Management Policy
 - SW-ISMS-PRO-008: Supplier Security Assessment Procedure
 
 ### 8.4.2 Type and Extent of Control
@@ -389,7 +389,7 @@ Swedwise exercises care with customer property including:
 - **Customer systems**: Access credentials, system environments
 
 **Protection measures**:
-- Data classification and handling per SW-ISMS-POL-009 (Classification Policy)
+- Data classification and handling per SW-ISMS-POL-007 (Information Classification Policy)
 - Access controls and authentication (least privilege)
 - Data processing agreements (DPA) for personal data
 - Backup and recovery procedures
@@ -399,7 +399,7 @@ Swedwise exercises care with customer property including:
 - Customer notified immediately
 - Incident documented and investigated
 - Remediation actions taken
-- Reported per SW-ISMS-PRO-002 (Incident Management Procedure) if data breach
+- Reported per SW-ISMS-PRO-001 (Incident Management Procedure) if data breach
 
 ### 8.5.4 Preservation
 
@@ -570,7 +570,7 @@ Information security controls are implemented according to the risk treatment pl
 
 **Vulnerability and patch management**:
 - Automated vulnerability scanning
-- Critical patches within 72 hours
+- Fixes within the times in SW-ISMS-PRO-007 and SW-ISMS-POL-001: actively exploited within 7 days, critical within 14 days, high within 30 days
 - Monthly patch cycle for non-critical updates
 - SW-ISMS-PRO-007 (Vulnerability Management Procedure)
 
@@ -578,19 +578,19 @@ Information security controls are implemented according to the risk treatment pl
 - Microsoft 365 security alerts
 - Azure Security Center
 - Log retention 90 days minimum
-- SW-ISMS-POL-010 (Logging and Monitoring Policy)
+- SW-ISMS-POL-011 (Logging and Monitoring Policy)
 
 **Incident management**:
 - Incident classification and response
 - Incident response team defined
 - Post-incident review and lessons learned
-- SW-ISMS-PRO-002 (Incident Management Procedure)
+- SW-ISMS-PRO-001 (Incident Management Procedure)
 
 **Cryptography**:
 - TLS 1.2+ for data in transit
 - AES-256 for data at rest
 - Key management via Azure Key Vault
-- SW-ISMS-POL-006 (Cryptographic Controls Policy)
+- SW-ISMS-POL-009 (Cryptographic Controls Policy)
 
 **Backup and recovery**:
 - Microsoft 365 backup (3rd party solution)

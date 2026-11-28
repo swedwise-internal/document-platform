@@ -485,14 +485,14 @@ This policy is:
 **Policies:**
 - SW-IMS-POL-001: Integrated Management System Policy
 - SW-ISMS-POL-001: Information Security Policy
-- SW-ISMS-POL-002: Acceptable Use Policy
-- SW-ISMS-POL-003: Data Protection and Privacy Policy
-- SW-ISMS-POL-004: Access Control Policy
+- SW-ISMS-POL-003: Acceptable Use Policy
+- SW-ISMS-POL-004: Data Protection Policy
+- SW-ISMS-POL-002: Access Control Policy
 - SW-ISMS-POL-007: Information Classification Policy
 
 **Procedures:**
-- [TBD - SW-ISMS-PRO-001: Access Control Procedure]
-- [TBD - SW-ISMS-PRO-006: Security Incident Management Procedure]
+- [TBD - SW-ISMS-PRO-002: Access Management Procedure]
+- [TBD - SW-ISMS-PRO-001: Incident Management Procedure]
 - [TBD - SW-HR-PRO-001: Onboarding Procedure]
 - [TBD - SW-HR-PRO-002: Offboarding Procedure]
 

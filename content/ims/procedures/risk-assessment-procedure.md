@@ -389,7 +389,7 @@ For each unacceptable risk, select appropriate treatment option(s):
 
 ### 7.1 Integrated Risk Register
 
-All identified risks are documented in the **Integrated Risk Register** (SW-IMS-FRM-003):
+All identified risks are documented in the **Integrated Risk Register** (SW-IMS-REG-001):
 
 **Minimum fields**:
 
@@ -536,10 +536,10 @@ Risk assessments are conducted when:
 - **SW-EMS-POL-001** - Environmental Policy
 - **SW-QMS-POL-001** - Quality Policy
 - **SW-IMS-PRO-001** - Document Control Procedure
-- **SW-IMS-PRO-003** - Incident Management Procedure
-- **SW-IMS-PRO-004** - Internal Audit Procedure
-- **SW-IMS-PRO-005** - Management Review Procedure
-- **SW-IMS-FRM-003** - Integrated Risk Register Template
+- **SW-ISMS-PRO-001** - Incident Management Procedure
+- **SW-IMS-PRO-003** - Internal Audit Procedure
+- **SW-IMS-PRO-004** - Management Review Procedure
+- **SW-IMS-FRM-005** - Integrated Risk Register Template
 - **SW-IMS-FRM-004** - Risk Treatment Plan Template
 - **SW-ISMS-SOA-001** - Statement of Applicability (SW-ISMS-FRM-001 is obsolete)
 - **SW-EMS-FRM-001** - Environmental Aspect Assessment Form (the register is SW-EMS-REG-001)

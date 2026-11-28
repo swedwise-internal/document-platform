@@ -284,11 +284,11 @@ This policy is:
 - SW-EMS-POL-001: Environmental Policy
 
 **Procedures:**
-- [TBD - SW-QMS-PRO-001: Document Control Procedure]
-- [TBD - SW-QMS-PRO-002: Internal Audit Procedure]
-- [TBD - SW-QMS-PRO-003: Management Review Procedure]
-- [TBD - SW-QMS-PRO-004: Corrective Action Procedure]
-- [TBD - SW-QMS-PRO-005: Customer Feedback and Satisfaction Procedure]
+- [TBD - SW-IMS-PRO-001: Document Control Procedure]
+- [TBD - SW-IMS-PRO-003: Internal Audit Procedure]
+- [TBD - SW-IMS-PRO-004: Management Review Procedure]
+- [TBD - SW-IMS-PRO-005: Nonconformity and Corrective Action Procedure]
+- [TBD - SW-QMS-PRO-002: Customer Feedback and Complaint Handling Procedure]
 - [TBD - SW-QMS-PRO-006: Project Quality Management Procedure]
 
 **Guidelines:**

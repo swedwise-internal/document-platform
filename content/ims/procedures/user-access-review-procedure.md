@@ -741,7 +741,7 @@ The group requires a documented onboarding and offboarding routine and a half-ye
 
 **Guidelines:**
 - [TBD - SW-ISMS-GUI-001: Information Classification Guideline]
-- [TBD - SW-ISMS-GUI-003: Password and Authentication Guideline]
+- [TBD - SW-ISMS-GUI-002: Password and Authentication Guideline]
 
 **Forms:**
 - [TBD - SW-ISMS-FRM-015: Access Review Attestation Form]
