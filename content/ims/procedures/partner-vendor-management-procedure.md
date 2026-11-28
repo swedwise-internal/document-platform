@@ -133,10 +133,10 @@ win (`purchasing.orders`), and the vendor's invoice is matched to it before paym
 (`purchasing.supplier-invoices`). Subcontractor people are invited to the hub and booked like our own
 (`parties.people`, SW-QMS-PRO-006).
 
-### Step 7: Review the partnership yearly
+### Step 7: Review the partnership
 
-Once a year, and before a programme or agreement renewal, the CCO reviews each Strategic and Important
-partner: revenue and margin on its products, programme status and certifications, support quality, security
+Every 12 months for a Strategic and every 24 months for an Important partner, and before a programme or agreement
+renewal, the CCO reviews the partner: revenue and margin on its products, programme status and certifications, support quality, security
 and environmental follow-up, issues raised. The result — continue, change or leave — is recorded with the
 party (SW-ISMS-FRM-014 Supplier Performance Review Template may be used).
 
@@ -162,7 +162,7 @@ first, access is removed, information returned or destroyed, the party switched 
 | KPI | Definition | Source of the number | Target |
 |-----|------------|----------------------|--------|
 | Programme requirements met | Share of partner programmes where the certification requirements are met | Hub competence against programme requirements | 100 % |
-| Strategic and Important partners reviewed | Share reviewed in the last 12 months | Party workspace review records | 100 % |
+| Strategic and Important partners reviewed | Share reviewed within their cycle (12 months Strategic, 24 months Important) | Party workspace review records | 100 % |
 | Partners assessed for security where required | Share of partners handling information with a current assessment | SW-ISMS-PRO-008 records | 100 % |
 | Revenue and margin per vendor's products | Per year | Hub profitability per product (`profitability.dimensions`) | Trend only |
 | Supplier invoices matched before payment | Share of vendor and subcontractor invoices matched to an order | Hub (`purchasing.supplier-invoices`) | `[to confirm]` |

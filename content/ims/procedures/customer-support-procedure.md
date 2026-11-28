@@ -159,8 +159,8 @@ For cases on solutions Matrix operates:
 | The case is, or may be… | Do this | Procedure |
 |-------------------------|---------|-----------|
 | An information security incident (unauthorised access, data leak, malware, loss of availability caused by an attack) | Report to the CISO at once; do not investigate on your own; keep the ticket as the customer's channel | SW-ISMS-PRO-001 |
-| A personal data breach | As above; the CISO decides on notification | SW-ISMS-PRO-001, SW-ISMS-POL-004 |
-| A request from a data subject (see or erase their data) | Record on the ticket and pass to the person responsible for data protection `[to confirm: who]` | SW-ISMS-POL-004 |
+| A personal data breach | As above, and tell the Privacy Lead at once: the CISO assesses the technical severity and the Privacy Lead decides on notification; every breach is reported immediately to the CEO and the Storskogen group's IT lead (SW-ISMS-POL-004) | SW-ISMS-PRO-001, SW-ISMS-POL-004 |
+| A request from a data subject (see or erase their data) | Record on the ticket and pass to the Privacy Lead (SW-ISMS-POL-004) | SW-ISMS-POL-004 |
 | A recurring problem (same cause in several tickets) | Raise a problem record | SW-ISMS-PRO-011 |
 | A complaint about Swedwise's service | Record as a complaint | SW-QMS-PRO-002 |
 | A nonconformity in Swedwise's own work | Raise a nonconformity | SW-IMS-PRO-005 |

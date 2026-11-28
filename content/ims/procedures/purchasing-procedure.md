@@ -127,9 +127,9 @@ processed, and assessment are filed in the party's xECM workspace.
 
 ### Step 7: Follow up suppliers
 
-1. Strategic and Important ordinary suppliers are reviewed as SW-IMS-POL-003 section 4.5 sets out (Strategic at
-   least yearly, quarterly for critical services; Important at least yearly; Standard when issues or a renewal
-   call for it); SW-ISMS-FRM-014 Supplier Performance Review Template may be used.
+1. Strategic and Important ordinary suppliers are reviewed as SW-IMS-POL-003 section 4.5 sets out (Strategic every
+   12 months, Important every 24 months, both before an agreement is renewed; Standard suppliers stay in Fortnox
+   and are not evaluated); SW-ISMS-FRM-014 Supplier Performance Review Template may be used.
    The review covers delivery, quality, security, environment and cost.
 2. Problems with a supplier are raised with the supplier and, when they are a nonconformity, handled under
    SW-IMS-PRO-005.

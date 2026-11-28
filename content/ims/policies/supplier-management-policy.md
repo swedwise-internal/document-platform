@@ -42,9 +42,11 @@ This policy applies to:
 
 | Category | Description | Examples |
 |----------|-------------|----------|
-| **Strategic** | Critical to business operations; difficult to replace; high risk/value | Data center (Entiros), software partners (OpenText, Salesforce), Microsoft 365/Azure |
-| **Important** | Significant impact on operations; moderate risk/value | Support tools, recruitment agencies, key subcontractors |
-| **Standard** | Regular suppliers; lower risk/value; alternatives available | Office supplies, travel services, equipment vendors |
+| **Strategic** (Strategisk) | Hard to replace; stops the business | Data center (Entiros), software partners (OpenText, Salesforce, Xware), Microsoft, Fortnox, Nexta |
+| **Important** (Viktig) | Noticeable; alternatives exist | Quadient, Orbify, landlords, subcontractors we deliver with |
+| **Standard** | Easy to replace | Office supplies, electricity, cleaning, travel services |
+
+The category decides the follow-up and the kind decides the owner: partners, product vendors and subcontractors are owned by the CCO (SW-QMS-PRO-007), ordinary suppliers by the CFO (SW-IMS-PRO-015). Standard suppliers stay in Fortnox's supplier register and are not evaluated. Source: Supplier kinds and categories, decided 2026-11-25 (Swedwise.Nexta docs/decisions/2026-11-25-supplier-kinds-and-categories.md).
 
 This policy applies most rigorously to Strategic and Important suppliers, with proportionate requirements for Standard suppliers.
 
@@ -176,18 +178,18 @@ Environmental considerations are included in supplier evaluations and discussed 
 Supplier performance is monitored based on category and risk:
 
 #### Strategic Suppliers
-- **Formal Reviews**: At least annually, or quarterly for critical services
+- **Formal Reviews**: Evaluated every 12 months, and before an agreement is renewed; more often when the agreement or a security risk calls for it
 - **Performance Metrics**: Defined KPIs aligned with contract (e.g., uptime, response times, quality)
 - **Continuous Monitoring**: Ongoing tracking of incidents, service quality, relationship health
 - **Structured Meetings**: Regular business reviews with supplier management
 
 #### Important Suppliers
-- **Periodic Review**: At least annually
+- **Periodic Review**: Evaluated every 24 months, and before an agreement is renewed
 - **Issue Tracking**: Log and track issues, resolution effectiveness
 - **Feedback Collection**: Input from internal users of supplier services
 
 #### Standard Suppliers
-- **As-Needed Review**: Triggered by issues or contract renewal
+- **No evaluation**: Kept in Fortnox's supplier register; problems are handled when they arise
 - **Basic Tracking**: Major issues or complaints logged
 
 #### Review Content

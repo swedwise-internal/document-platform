@@ -317,14 +317,14 @@ For suppliers supporting SaaS operations or handling customer data:
 - Incident response capability
 - Compliance with relevant standards (ISO 27001, SOC 2)
 
-**Due Diligence for Critical Suppliers:**
+**Due Diligence for Strategic Suppliers:**
 - Detailed security assessment or audit
 - Reference checks with similar customers
 - Contract security terms negotiation
 - Ongoing security monitoring provisions
 
 **Examples:**
-- Entiros AB (data center): Critical supplier, comprehensive security review
+- Entiros AB (data center): Strategic supplier, comprehensive security review
 - OpenText (software licensing): Established vendor, certifications reviewed
 - Monitoring/security services: Security assessment required
 
@@ -424,10 +424,10 @@ Ongoing management of supplier relationships:
 - Innovation and improvement (proactive suggestions, partnership)
 - Compliance (contractual terms, security, environmental)
 
-**Review Frequency:**
-- Critical suppliers: Quarterly
-- Important suppliers: Semi-annually or annually
-- Standard suppliers: As needed or periodic spot checks
+**Review Frequency** (Supplier kinds and categories, decided 2026-11-25 (Swedwise.Nexta docs/decisions/2026-11-25-supplier-kinds-and-categories.md)):
+- Strategic suppliers: every 12 months
+- Important suppliers: every 24 months
+- Standard suppliers: kept in Fortnox's supplier register, not evaluated
 
 **Performance Issues:**
 - Document issues and communicate with supplier
