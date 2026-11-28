@@ -46,14 +46,14 @@ points here. Only the control numbers and titles are used; no standard text.
 5. A.8.16 Monitoring activities and A.8.28 Secure coding, excluded in version 1.1, are applicable. A.7.4, A.8.11 and
    A.8.33 are applicable pending assessment.
 
-## 2. Summary of the worklist (2026-11-10)
+## 2. Summary of the worklist (counted from the rows in section 3, 2026-11-28)
 
 | Implementation | Rows |
 |---|---|
 | Verified implemented | 0 |
-| Partial | 52 |
+| Partial | 53 |
 | Planned | 6 |
-| Not assessed | 35 |
+| Not assessed | 34 |
 | **Total** | **93** |
 
 0 rows verified implemented means no row has shown evidence in this review — not that nothing is in place.
@@ -66,7 +66,7 @@ Sources of the 2026-11-10 assessment: Swedwise's own document inventory (the con
 
 | Control | Title | Applicable (reason) | Implementation | What exists (source, date) | Gap | Owner |
 |---|---|---|---|---|---|---|
-| A.5.1 | Policies for information security | Yes | Partial | Storskogen group IT, information security and IT continuity policies 2024-11-06 apply to Swedwise | Swedwise policies (SW-ISMS-POL-001 and others) are drafts; annual read-and-confirm not shown (CIT `policies-read`) | CEO |
+| A.5.1 | Policies for information security | Yes | Partial | Storskogen group IT, information security and IT continuity policies 2024-11-06 apply to Swedwise | SW-ISMS-POL-001 v1.2 approved 2026-11-17, the other Swedwise policies are drafts; annual read-and-confirm not shown (CIT `policies-read`) | CEO |
 | A.5.2 | Information security roles and responsibilities | Yes | Partial | Role descriptions 2026-04-21; IMS roles mapped to jobs (SW-IMS-MAN-005 4.1.2) | CISO proposed, not decided | CEO |
 | A.5.3 | Segregation of duties | Yes | Partial | Finance: attest instruction 2023-04-11 (owner CEO, set by the board; nobody approves their own expense, payments need two people) and the CEO instruction reissued every year, latest 2026-01-28 (inventory `dropbox:Bokslut/…/1 Företagshandlingar/`, `mail:ma-and-owners/`); group finance handbook 1.0 2021-08-11 | Payments: Nordea Corporate requires two people to approve each payment (four-eyes principle set in the bank, owner 2026-11-17); the bank logs every payment and approval (owner 2026-11-17). Tested every year in Storskogen's internal control self-assessment (IKFR, limited scope): control 14 supplier data changed in duality, 16 payments in duality with a system lock in the bank, 18 salaries approved in duality; the 2026 assessment for Swedwise AB found 29 of 29 tested controls effective (inventory `dropbox:Bokslut/Storskogen/2026_Självutvärdering IKFR_begränsat scope Swedwise AB.pptx`, samples in `Stickprov självutvärdering 2025-2026.xlsx`). The 2026-10-19 payment list from the accounting shows no approvers because approval happens in the bank; IT: the COO is IMS Owner, IT Manager, owner of most IT systems and runs the yearly user review, with no compensating control | CFO, CISO |
 | A.5.4 | Management responsibilities | Yes | Not assessed | Draft: SW-IMS-MAN-005; leadership flow proposed 2026-11-06 | Drafts and a proposal only | CEO |
@@ -77,7 +77,7 @@ Sources of the 2026-11-10 assessment: Swedwise's own document inventory (the con
 | A.5.9 | Inventory of information and other associated assets | Yes | Partial | CompanyIT `systems.toml` (35 systems); Intune enrolment configured (CompanyIT guide v0.69.0, 2026-11-06) | Device inventory coverage not shown | COO |
 | A.5.10 | Acceptable use of information and other associated assets | Yes | Partial | Storskogen IT policy 2024-11-06 applies | SW-ISMS-POL-003 is a draft | CISO |
 | A.5.11 | Return of assets | Yes | Not assessed | Draft: SW-ISMS-PRO-012 6.7 | Draft only; CIT `joiner-leaver-routine-check` needs action | COO |
-| A.5.12 | Classification of information | Yes | Not assessed | Draft: SW-ISMS-POL-007 | Sensitivity labels not measured | CISO |
+| A.5.12 | Classification of information | Yes | Not assessed | SW-ISMS-POL-007 v1.1 approved 2026-11-17 | Sensitivity labels not measured | CISO |
 | A.5.13 | Labelling of information | Yes | Not assessed | — | Purview labels not measured | CISO |
 | A.5.14 | Information transfer | Yes | Partial | DLP for mail, SharePoint and OneDrive in test mode since 2026-11-06 (CompanyIT guide v0.69.0, 2026-11-06) | Blocking before 2026-11-22 | CISO |
 | A.5.15 | Access control | Yes | Partial | CompanyIT rule-kept access groups | SW-ISMS-POL-002 is a draft | COO |
