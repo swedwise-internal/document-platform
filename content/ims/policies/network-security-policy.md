@@ -193,7 +193,7 @@ All networks protected by firewalls:
 - Review documented with date and reviewer
 
 **Change Management:**
-- Firewall changes follow change management process [TBD - SW-ISMS-PRO-004]
+- Firewall changes follow the change management procedure (SW-IMS-PRO-008)
 - Emergency changes permitted with post-implementation review
 - All changes logged with date, requester, approver, and purpose
 - Configuration backups before changes
@@ -736,7 +736,7 @@ Non-compliance creating security risks is treated as a security incident and inv
 
 **Procedures:**
 - [TBD - SW-ISMS-PRO-002: Incident Management Procedure]
-- [TBD - SW-ISMS-PRO-004: Change Management Procedure]
+- SW-IMS-PRO-008: Change Management Procedure
 - [TBD - SW-ISMS-PRO-XXX: Patch Management Procedure]
 - [TBD - SW-ISMS-PRO-XXX: Network Device Configuration Procedure]
 

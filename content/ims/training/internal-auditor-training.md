@@ -577,7 +577,7 @@ Each nonconformity should follow this structure:
 **Classification**: Major or Minor
 
 **Requirement**: Specific ISO clause, policy, or procedure violated
-- Example: "ISO 27001 Annex A.9.2.5 requires periodic review of user access rights. SW-ISMS-PRO-005 Section 4.3 specifies quarterly reviews."
+- Example: "ISO/IEC 27001:2022 Annex A.5.18 requires access rights to be reviewed. SW-ISMS-PRO-010 sets how often and by whom."
 
 **Evidence**: Objective facts supporting the finding
 - Example: "Review of access control records for Q1 2025 shows no documented access reviews. Interviewed CISO (John Andersson, 2025-06-15) confirmed reviews were not conducted due to resource constraints. Sampled 6 user accounts: 0 of 6 show evidence of quarterly review."
@@ -607,7 +607,7 @@ Each nonconformity should follow this structure:
 "The IT department obviously doesn't care about security. They never do access reviews and probably haven't for years. This is a huge problem and could get us in serious trouble."
 
 **Example - Good Writing**:
-"Review of access control records for Q1 2025 shows no documented quarterly access reviews as required by ISO 27001 A.9.2.5 and SW-ISMS-PRO-005 Section 4.3. This represents a risk of unauthorized access remaining undetected and may result in a nonconformity during the certification audit."
+"Review of access control records for Q1 2025 shows no documented access review in the period required by ISO/IEC 27001:2022 A.5.18 and SW-ISMS-PRO-010. This represents a risk of unauthorized access remaining undetected and may result in a nonconformity during the certification audit."
 
 ### Report Distribution
 

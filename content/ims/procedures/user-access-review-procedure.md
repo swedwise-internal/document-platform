@@ -737,7 +737,7 @@ The group requires a documented onboarding and offboarding routine and a half-ye
 **Procedures:**
 - SW-IMS-PRO-001: Document Control Procedure
 - SW-ISMS-PRO-002: Access Management Procedure
-- [TBD - SW-ISMS-PRO-005: Change Management Procedure]
+- SW-IMS-PRO-008: Change Management Procedure
 
 **Guidelines:**
 - [TBD - SW-ISMS-GUI-001: Information Classification Guideline]

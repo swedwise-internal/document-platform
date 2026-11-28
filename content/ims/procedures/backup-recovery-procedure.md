@@ -877,8 +877,8 @@ Backup and recovery is critical component of incident response.
 **Procedures:**
 - SW-IMS-PRO-001: Document Control Procedure
 - SW-ISMS-PRO-001: Incident Management Procedure
-- [TBD - SW-ISMS-PRO-004: Business Continuity and Disaster Recovery Procedure]
-- [TBD - SW-ISMS-PRO-005: Change Management Procedure]
+- SW-IMS-POL-005: Business Continuity Policy
+- SW-IMS-PRO-008: Change Management Procedure
 
 **Guidelines:**
 - [TBD - SW-ISMS-GUI-001: Information Classification Guideline]

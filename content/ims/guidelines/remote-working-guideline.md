@@ -358,7 +358,7 @@ This guideline applies to all Swedwise staff working remotely in:
 2. Report to police (get police report number)
 3. IT will remote wipe device
 4. Change passwords for accounts accessed from device
-5. Follow incident response procedure (SW-ISMS-PRO-005)
+5. Follow the incident management procedure (SW-ISMS-PRO-001)
 
 ## Privacy and Confidentiality
 
@@ -752,7 +752,7 @@ A: Discuss with your manager. Generally, core hours should overlap with team (fo
 - SW-ISMS-GUI-002: Password and Authentication Guideline
 - SW-ISMS-GUI-003: Clean Desk and Clear Screen Guideline
 - SW-ISMS-GUI-004: Mobile Device Security Guideline
-- SW-ISMS-PRO-005: Incident Response Procedure
+- SW-ISMS-PRO-001: Incident Management Procedure
 
 ## Document Control
 

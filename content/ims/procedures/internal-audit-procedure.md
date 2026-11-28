@@ -407,7 +407,7 @@ Each nonconformity clearly states:
 **Requirement**: Specific ISO clause, policy, or procedure violated
 
 **Evidence**: Objective facts supporting the finding
-- Example: "Review of access logs for Q1 2025 showed no evidence of quarterly access reviews (sampled 6 user accounts). Procedure SW-ISMS-PRO-001 Section 4.3 requires quarterly reviews."
+- Example: "Review of access logs for Q1 2025 showed no evidence of quarterly access reviews (sampled 6 user accounts). Procedure SW-ISMS-PRO-010 sets the review interval."
 
 **Potential Impact**: Consequences if not corrected
 - Example: "Risk of unauthorized access remaining undetected; non-compliance with ISO 27001 A.5.18."

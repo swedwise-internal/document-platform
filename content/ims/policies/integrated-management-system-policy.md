@@ -463,7 +463,7 @@ This policy is:
 - SW-ISMS-POL-002: Acceptable Use Policy
 - SW-ISMS-POL-003: Data Protection and Privacy Policy
 - SW-ISMS-POL-004: Access Control Policy
-- SW-ISMS-POL-005: Business Continuity Policy
+- SW-IMS-POL-005: Business Continuity Policy
 - SW-ISMS-POL-006: HR Security Policy
 - SW-ISMS-POL-007: Information Classification Policy
 

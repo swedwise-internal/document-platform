@@ -374,7 +374,7 @@ Asset Owners must:
 - Change in asset classification
 - Change in access permissions
 
-**Process:** Follow Change Management Procedure [TBD - SW-ISMS-PRO-005]
+**Process:** Follow the Change Management Procedure (SW-IMS-PRO-008)
 
 ### 8.5 Decommissioning and Disposal
 
@@ -829,7 +829,7 @@ Asset Owners must:
 - SW-IMS-PRO-001: Document Control Procedure
 - SW-ISMS-PRO-001: Incident Management Procedure
 - SW-ISMS-PRO-002: Access Management Procedure
-- [TBD - SW-ISMS-PRO-005: Change Management Procedure]
+- SW-IMS-PRO-008: Change Management Procedure
 - [TBD - SW-ISMS-PRO-007: Vulnerability Management Procedure]
 
 **Guidelines:**

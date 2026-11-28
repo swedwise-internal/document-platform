@@ -270,7 +270,7 @@ Swedwise monitors and measures information security performance to evaluate effe
 - Microsoft 365 security dashboard
 - Azure Security Center
 - Security incident logs (SW-ISMS-PRO-002)
-- Vulnerability scan reports (SW-ISMS-PRO-005)
+- Vulnerability scan reports (SW-ISMS-PRO-007)
 - Access review records (SW-ISMS-PRO-007)
 - Training platform (security awareness completion)
 

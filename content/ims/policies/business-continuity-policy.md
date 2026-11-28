@@ -395,7 +395,7 @@ This policy is:
 **Procedures:**
 - [TBD - SW-IMS-PRO-001: Business Continuity Planning Procedure]
 - [TBD - SW-IMS-PRO-002: Incident Management Procedure]
-- [TBD - SW-ISMS-PRO-005: Backup and Recovery Procedure]
+- SW-ISMS-PRO-003: Backup and Recovery Procedure
 - [TBD - SW-IMS-PRO-003: Risk Assessment Procedure]
 
 **Plans:**

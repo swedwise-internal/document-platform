@@ -605,7 +605,7 @@ A: Data breach, customer contract violation, regulatory penalties, loss of trust
 - SW-ISMS-GUI-001: Information Classification Guideline
 - SW-ISMS-GUI-004: Mobile Device Security Guideline
 - SW-ISMS-GUI-006: Remote Working Guideline
-- SW-ISMS-PRO-005: Incident Response Procedure
+- SW-ISMS-PRO-001: Incident Management Procedure
 
 ## Document Control
 

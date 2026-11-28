@@ -16,7 +16,7 @@ required_for_certification: true
 related_documents:
   - SW-IMS-POL-001
   - SW-QMS-PRO-001
-  - SW-IMS-PRO-007
+  - SW-IMS-PRO-008
   - SW-IMS-PRO-002
   - SW-ISMS-SOA-001
 ---
@@ -66,7 +66,7 @@ Swedwise plans, implements, and controls processes needed to meet requirements f
 
 **Process controls documented in**:
 - SW-QMS-PRO-001: Service Delivery Procedure
-- SW-IMS-PRO-007: Change Management Procedure
+- SW-IMS-PRO-008: Change Management Procedure
 - SW-IMS-POL-002: Supplier Management Policy
 - Specific operational procedures for each process
 
@@ -196,7 +196,7 @@ When requirements for products/services change, Swedwise ensures:
 
 **Change management**:
 - For projects: Change request process per project methodology
-- For SaaS services: SW-IMS-PRO-007 (Change Management Procedure)
+- For SaaS services: SW-IMS-PRO-008 (Change Management Procedure)
 
 **Document updates**:
 - Relevant documented information updated to reflect changes
@@ -438,7 +438,7 @@ Swedwise considers post-delivery activities to meet requirements:
 ### 8.5.6 Control of Changes
 
 Changes to production or service provision are:
-- **Reviewed and controlled**: SW-IMS-PRO-007 (Change Management Procedure)
+- **Reviewed and controlled**: SW-IMS-PRO-008 (Change Management Procedure)
 - **Impact assessed**: Technical, customer, security, environmental impact
 - **Approved**: Based on risk and criticality
 - **Documented**: Change records, approvals, implementation evidence
@@ -572,7 +572,7 @@ Information security controls are implemented according to the risk treatment pl
 - Automated vulnerability scanning
 - Critical patches within 72 hours
 - Monthly patch cycle for non-critical updates
-- SW-ISMS-PRO-005 (Vulnerability Management Procedure)
+- SW-ISMS-PRO-007 (Vulnerability Management Procedure)
 
 **Security monitoring**:
 - Microsoft 365 security alerts
@@ -596,7 +596,7 @@ Information security controls are implemented according to the risk treatment pl
 - Microsoft 365 backup (3rd party solution)
 - SaaS platform backup every 6 hours
 - Quarterly restore testing
-- SW-ISMS-PRO-004 (Backup and Recovery Procedure)
+- SW-ISMS-PRO-003 (Backup and Recovery Procedure)
 
 ---
 

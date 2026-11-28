@@ -216,7 +216,7 @@ Full-disk encryption protects all data on a device by encrypting the entire hard
 
 **Step 4: Inform Stakeholders**
 - If device contained customer data, inform customer (via manager/CISO)
-- Follow incident response procedure (SW-ISMS-PRO-005)
+- Follow the incident management procedure (SW-ISMS-PRO-001)
 
 ### Lost vs. Stolen
 
@@ -728,7 +728,7 @@ A: Only for non-confidential files. For confidential data, use encrypted file sh
 - SW-ISMS-GUI-002: Password and Authentication Guideline
 - SW-ISMS-GUI-003: Clean Desk and Clear Screen Guideline
 - SW-ISMS-GUI-006: Remote Working Guideline
-- SW-ISMS-PRO-005: Incident Response Procedure
+- SW-ISMS-PRO-001: Incident Management Procedure
 
 ## Document Control
 

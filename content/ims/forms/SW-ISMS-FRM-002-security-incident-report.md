@@ -11,7 +11,7 @@ review_date: 2025-01-15
 standard:
   - ISO 27001
 related_documents:
-  - SW-ISMS-PRO-004
+  - SW-ISMS-PRO-001
   - SW-ISMS-POL-001
 ---
 

@@ -904,7 +904,7 @@ A: Don't deploy. Fix the issue first. Security cannot be compromised for deadlin
 - SW-ISMS-GUI-001: Information Classification Guideline
 - SW-ISMS-GUI-002: Password and Authentication Guideline
 - SW-QMS-PRO-002: Change Management Procedure
-- SW-ISMS-PRO-005: Incident Response Procedure
+- SW-ISMS-PRO-001: Incident Management Procedure
 
 ## External Resources
 
