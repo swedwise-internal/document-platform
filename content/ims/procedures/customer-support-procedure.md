@@ -99,7 +99,7 @@ filed in the contract's xECM workspace. Tickets have no workspace of their own.
 | **First line (consultant)** | Takes new tickets, is case owner, answers within the SLA, resolves what can be resolved, escalates to second line |
 | **Second line (consultant)** | Takes escalated tickets, works the technical problem with Matrix, hands back to the case owner |
 | **Account manager** | Is told about cases that affect the customer relationship; owns commercial questions that come in as support (extra hours, new products) |
-| **CISO (COO, proposed)** | Takes over any case that is or may be an information security incident (SW-ISMS-PRO-001) |
+| **CISO (COO)** | Takes over any case that is or may be an information security incident (SW-ISMS-PRO-001) |
 | **Customer** | Reports cases through the agreed channels, gives the information asked for, confirms the resolution |
 
 ## 6. Procedure

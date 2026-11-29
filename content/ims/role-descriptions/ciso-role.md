@@ -22,7 +22,7 @@ related_documents:
 
 The Chief Information Security Officer (CISO) is responsible for establishing, implementing, maintaining, and continually improving Swedwise AB's Information Security Management System (ISMS) in accordance with ISO 27001:2022 requirements. The CISO ensures that information security is appropriately managed across the organization, protecting the confidentiality, integrity, and availability of information assets.
 
-**Held by**: COO (Operations) — proposed, not yet decided by top management
+**Held by**: COO (Operations), decided by the CEO 2026-11-29
 
 **Role Type**: Part-time functional role (estimated 20-30% time allocation)
 

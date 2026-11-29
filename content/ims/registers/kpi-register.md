@@ -110,13 +110,13 @@ objective). **Today** is Yes (can be produced now from an existing source), Part
 
 | ID | KPI | Objective | Formula | Where the number comes from | Owner (job) | Frequency | Target | Baseline | Today |
 |---|---|---|---|---|---|---|---|---|---|
-| KPI-Q-01 | Customer satisfaction score | O-Q1 | Mean rating (1–5) of answers in the period | Survey SW-QMS-FRM-005; later hub `support.satisfaction` (1.3) for support cases | Head of PMO & CI (Quality Lead) | Quarterly | ≥ 4.0 [to confirm after baseline] | [to measure] | No |
+| KPI-Q-01 | Customer satisfaction score | O-Q1 | Mean rating (1–5) of answers in the period | Survey SW-QMS-FRM-005; later hub `support.satisfaction` (1.3) for support cases | COO (Quality Lead) | Quarterly | ≥ 4.0 [to confirm after baseline] | [to measure] | No |
 | KPI-Q-02 | On-time deliverables | O-Q2 | Deliverables marked done on or before their planned week ÷ deliverables due in the period | Hub `delivery.deliverables`, `delivery.gates` (1.1) | CSO (Customer Success Lead) | Quarterly | ≥ 90% | [to measure] | Partly (hub-made projects only) |
 | KPI-Q-03 | Project budget variance | Process: project-delivery | (Forecast at completion − budget) ÷ budget, per project; share within ±10% | Hub `profitability.budget` (time from TimeLog via `time.external`) | CSO | Monthly | ≥ 80% of projects within ±10% [to confirm] | [to measure] | Yes |
 | KPI-Q-04 | Consultant utilisation | Process: resource-allocation | Billable hours ÷ capacity hours (capacity less holidays and absence) | Hub `profitability.utilisation`, `delivery.capacity` | CSO (Resource Management Lead) | Monthly | 70–85% (SW-IMS-PRO-006) [to confirm] | [to measure] | Yes |
 | KPI-Q-05 | Projects in red status | Process: project-delivery | Active projects with status red ÷ active projects | Hub `delivery.governance`, `delivery.portfolio` (1.1) | CSO | Monthly | [to set after baseline] | [to measure] | Partly (1.1) |
-| KPI-Q-06 | Customer complaints | O-Q1 | Complaints logged in the period | Complaint register SW-QMS-FRM-006; proposal: a complaint field or form on hub `support.tickets` | Head of PMO & CI (Quality Lead) | Monthly, reported quarterly | < 5 per quarter (SW-IMS-PRO-006) | [to measure] | No |
-| KPI-Q-07 | Complaints closed within target | O-Q1 | Complaints closed within the response time in SW-QMS-PRO-002 ÷ complaints closed | As KPI-Q-06 | Head of PMO & CI | Quarterly | [to confirm] | [to measure] | No |
+| KPI-Q-06 | Customer complaints | O-Q1 | Complaints logged in the period | Complaint register SW-QMS-FRM-006; proposal: a complaint field or form on hub `support.tickets` | COO (Quality Lead) | Monthly, reported quarterly | < 5 per quarter (SW-IMS-PRO-006) | [to measure] | No |
+| KPI-Q-07 | Complaints closed within target | O-Q1 | Complaints closed within the response time in SW-QMS-PRO-002 ÷ complaints closed | As KPI-Q-06 | COO (Quality Lead) | Quarterly | [to confirm] | [to measure] | No |
 | KPI-Q-08 | Customer retention | Process: account-management | Customers with an active contract at the start of the year that still have one at the end ÷ customers at the start | Hub `contracts.register`, `crm` (HubSpot via `sync`) | CCO (Customer Development Lead) | Quarterly | ≥ 95% (SW-IMS-PRO-006) | [to measure] | Yes |
 | KPI-Q-09 | Support response within SLA | Process: support-and-incidents | Tickets with first response within the SLA ÷ tickets | Hub `support.sla` (1.1); [to confirm: helpdesk in use today] | CSO (Service Delivery Manager) | Monthly | ≥ 95% [to confirm] | [to measure] | Partly |
 | KPI-Q-10 | Support resolution within SLA | Process: support-and-incidents | Tickets resolved within the SLA ÷ tickets resolved | As KPI-Q-09 | CSO (Service Delivery Manager) | Monthly | [to set after baseline] | [to measure] | Partly |
@@ -150,12 +150,12 @@ objective). **Today** is Yes (can be produced now from an existing source), Part
 
 | ID | KPI | Objective | Formula | Where the number comes from | Owner (job) | Frequency | Target | Baseline | Today |
 |---|---|---|---|---|---|---|---|---|---|
-| KPI-S-01 | Material security incidents | O-S1 | Incidents rated High or Critical in the period | Incident register (SW-ISMS-FRM-002 records); later hub `management.deviations` (1.3) | COO (CISO, proposed) | Monthly, reported quarterly | Zero | [to measure] | No |
-| KPI-S-02 | Security training completed | O-S2 | Staff who completed SW-ISMS training in the last 12 months ÷ staff | As KPI-P-01 | COO (CISO, proposed) | Quarterly | 100% | [to measure] | No |
+| KPI-S-01 | Material security incidents | O-S1 | Incidents rated High or Critical in the period | Incident register (SW-ISMS-FRM-002 records); later hub `management.deviations` (1.3) | COO (CISO) | Monthly, reported quarterly | Zero | [to measure] | No |
+| KPI-S-02 | Security training completed | O-S2 | Staff who completed SW-ISMS training in the last 12 months ÷ staff | As KPI-P-01 | COO (CISO) | Quarterly | 100% | [to measure] | No |
 | KPI-S-03 | High-risk vulnerabilities fixed within 30 days | O-S3 | High and critical findings closed within 30 days ÷ findings raised | [to confirm: scanner or endpoint management in use] | COO (IT Manager) | Monthly | 100% (critical < 7 days per SW-IMS-PRO-006) | [to measure] | No |
-| KPI-S-04 | Phishing simulation click rate | O-S4 | Recipients who clicked ÷ recipients | No tool [to confirm] | COO (CISO, proposed) | Quarterly | < 5% | [to measure] | No |
-| KPI-S-05 | MFA coverage | O-S1 | Enabled user accounts with MFA registered ÷ enabled user accounts | Entra (authentication methods registration report) | COO (CISO, proposed) | Monthly | 100% | [to measure] | Yes |
-| KPI-S-06 | Access reviews completed | O-S1 | Access reviews done on time ÷ reviews due (SW-ISMS user access review procedure) | Entra access reviews [to confirm: licence], SW-ISMS-FRM-004/-015 | COO (CISO, proposed) | Quarterly | 100% | [to measure] | Partly |
+| KPI-S-04 | Phishing simulation click rate | O-S4 | Recipients who clicked ÷ recipients | No tool [to confirm] | COO (CISO) | Quarterly | < 5% | [to measure] | No |
+| KPI-S-05 | MFA coverage | O-S1 | Enabled user accounts with MFA registered ÷ enabled user accounts | Entra (authentication methods registration report) | COO (CISO) | Monthly | 100% | [to measure] | Yes |
+| KPI-S-06 | Access reviews completed | O-S1 | Access reviews done on time ÷ reviews due (SW-ISMS user access review procedure) | Entra access reviews [to confirm: licence], SW-ISMS-FRM-004/-015 | COO (CISO) | Quarterly | 100% | [to measure] | Partly |
 | KPI-S-07 | Backup success | O-S1 | Successful backup jobs ÷ scheduled jobs | [to confirm: which backups Swedwise runs for its own systems] | COO (IT Manager) | Monthly | 100% | [to measure] | No |
 
 ### 4.5 The management system itself
@@ -165,7 +165,7 @@ objective). **Today** is Yes (can be produced now from an existing source), Part
 | KPI-IMS-01 | Audit programme on schedule | Process: internal-audit | Audits held in their planned quarter ÷ audits planned (SW-IMS-REG-007) | SW-IMS-REG-007; later hub `management.audits` (1.3) | COO (IMS Owner) | Quarterly | 100% | 0 of 16 (no audit due yet) | Yes (by hand) |
 | KPI-IMS-02 | Major nonconformities from audits | Process: internal-audit | Major nonconformities raised in the period | Audit reports; later hub `management.audits` (1.3) | COO (IMS Owner) | Per audit, reported quarterly | Zero at certification | [to measure] | No (no audits yet) |
 | KPI-IMS-03 | Corrective actions closed on time | O-C2 | Corrective actions closed by their due date ÷ actions due | Corrective action register (none); later hub `management.deviations` (1.3) | COO (IMS Owner) | Quarterly | ≥ 90% (MAN-006) | [to measure] | No |
-| KPI-IMS-04 | Improvements implemented | O-C1 | Improvement suggestions implemented in the period | Improvement register SW-IMS-REG-005 (does not exist); SW-IMS-FRM-002 | Head of PMO & CI | Quarterly | ≥ 20 per year (MAN-006) | [to measure] | No |
+| KPI-IMS-04 | Improvements implemented | O-C1 | Improvement suggestions implemented in the period | Improvement register SW-IMS-REG-005 (does not exist); SW-IMS-FRM-002 | COO (Quality Lead) | Quarterly | ≥ 20 per year (MAN-006) | [to measure] | No |
 | KPI-IMS-05 | IMS documents approved and in date | Process: document-control | Documents with status approved and review date not passed ÷ IMS documents | Document platform (`content/ims/` frontmatter `status`, `review_date`) | COO (IMS Owner) | Monthly | 100% before certification | 0 of 128 approved (measured 2026-10-28) | Yes |
 | KPI-IMS-06 | IMS roles held by a named person | Process: document-control, management-review | IMS roles with a named, appointed person ÷ IMS roles | Appointment records; Nexta `processes.json` `organisation.ims_roles` | COO (IMS Owner) | Quarterly | 100% | 0 of 12 (2026-10-29) | Yes (by hand) |
 | KPI-IMS-07 | Management review actions closed on time | Process: management-review | Actions closed by their due date ÷ actions due | SW-IMS-FRM-006; later hub `leadership.reviews`, `leadership.decisions` (1.3) | COO (IMS Owner) | Quarterly | ≥ 90% [to confirm] | [to measure] | No (no review held) |
@@ -191,7 +191,7 @@ objective). **Today** is Yes (can be produced now from an existing source), Part
    issued; MAN-006 and PRO-006 now point to this register.
 7. **Roles in PRO-006 that no job holds:** "SaaS Operations Lead", "Training Coordinator", "Office Manager",
    "Support Lead", "PMO". In this register they map to the CSO (service delivery), the CSO or HR (training),
-   the CFO (environment) and the Head of PMO & CI.
+   the CFO (environment) and the COO (quality).
 
 ## 6. Review
 

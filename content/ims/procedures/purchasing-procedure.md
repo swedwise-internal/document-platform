@@ -74,7 +74,7 @@ attestation in Fortnox]`.
 | **Requester (any employee)** | States the need, gets approval before ordering, confirms receipt |
 | **Budget holder (unit manager: COO, CSO, CCO, HR)** | Approves purchases within their budget and authority level |
 | **CEO** | Approves purchases above the management team's authority |
-| **CISO (COO, proposed)** | Assesses suppliers that will handle Swedwise's information or provide IT and cloud services (SW-ISMS-PRO-008) |
+| **CISO (COO)** | Assesses suppliers that will handle Swedwise's information or provide IT and cloud services (SW-ISMS-PRO-008) |
 | **IT Manager (COO)** | Sets the standards for IT equipment and software bought for internal use; receives IT assets into the asset register |
 | **Environmental Lead (CFO)** | Sets the environmental criteria for purchases with significant environmental aspects (equipment, travel, data centres) |
 

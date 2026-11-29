@@ -58,7 +58,7 @@ that decides the purposes and means of processing; a member of management cannot
 ## Segregation from the CISO
 
 The Privacy Lead and the CISO are **never held by the same person**. The owner, 2026-10-29: «Ciso och DPO får aldrig
-vara samma» (the CISO and the DPO must never be the same person). The CISO (held by the COO, proposed) protects the
+vara samma» (the CISO and the DPO must never be the same person). The CISO (held by the COO) protects the
 information; the Privacy Lead decides whether the processing of personal data is lawful and answers for it. A breach
 is assessed by both, and the Privacy Lead decides on notification.
 
@@ -113,7 +113,7 @@ The Privacy Lead has authority to:
 
 | Role / job | Interaction | Frequency |
 |---|---|---|
-| **CISO** (COO, proposed) | Security of personal data, access control, breach assessment | Monthly and at every breach |
+| **CISO** (COO) | Security of personal data, access control, breach assessment | Monthly and at every breach |
 | **HR / People & Culture** | Employee and candidate data, HR systems | Quarterly |
 | **CFO** (stand-in) | Data processing agreements with ordinary suppliers; payroll and finance data; stand-in during absence | Quarterly and during absence |
 | **CCO** | Customer and partner contracts; marketing and CRM data | As needed |

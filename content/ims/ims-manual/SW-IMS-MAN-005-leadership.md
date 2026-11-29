@@ -443,10 +443,10 @@ Management team: CEO, COO, CFO, CSO, CCO
 |----------|---------------|------|------------------|
 | Top management (overall IMS accountability) | CEO | — (reports to the board) | — |
 | IMS Owner | COO | Operations | SW-IMS-ROLE-001 |
-| Quality Lead | Head of PMO & Continuous Improvement (reports to the COO) | Operations | SW-QMS-ROLE-001 |
-| Continual improvement | Head of PMO & Continuous Improvement | Operations | — |
+| Quality Lead | COO (decided by the CEO 2026-11-29) | Operations | SW-QMS-ROLE-001 |
+| Continual improvement | COO (process owner, first assessment 2026-11-16) | Operations | — |
 | Environmental Lead | CFO | Finance | SW-EMS-ROLE-001 |
-| CISO | COO (proposed) | Operations | SW-ISMS-ROLE-001 |
+| CISO | COO (decided by the CEO 2026-11-29) | Operations | SW-ISMS-ROLE-001 |
 | IT Manager | COO | Operations | — |
 | Service Delivery Manager | CSO | Professional Services | SW-QMS-ROLE-002 |
 | Customer Success Lead | CSO | Professional Services | — |
@@ -597,7 +597,7 @@ Roles marked *proposed* are not yet decided by top management. One job can hold 
 
 #### 4.2.4 Quality Lead
 
-**Current Assignee**: Head of PMO & Continuous Improvement (Operations)
+**Current Assignee**: COO (Operations), decided by the CEO 2026-11-29
 **Reports to**: COO
 **Time Allocation**: [TBD - e.g., 20-30%]
 
@@ -702,7 +702,7 @@ Roles marked *proposed* are not yet decided by top management. One job can hold 
 
 #### 4.2.6 Chief Information Security Officer (CISO)
 
-**Current Assignee**: COO (proposed) (Operations)
+**Current Assignee**: COO (Operations)
 **Reports to**: CEO
 **Time Allocation**: [TBD - e.g., 20-30% steady state, 40-50% during implementation]
 
@@ -887,7 +887,7 @@ The Storskogen group requires each company to have a defined IT Manager role (St
 
 Key authorities within the IMS:
 
-| Decision / Action | CEO | Management Team (CEO, COO, CFO, CSO, CCO) | IMS Owner (COO) | Quality Lead (Head of PMO & CI) | Environmental Lead (CFO) | CISO (COO, proposed) | Unit head (COO, CFO, CSO, CCO) |
+| Decision / Action | CEO | Management Team (CEO, COO, CFO, CSO, CCO) | IMS Owner (COO) | Quality Lead (COO) | Environmental Lead (CFO) | CISO (COO) | Unit head (COO, CFO, CSO, CCO) |
 |------------------|-----|----------------|-----------|--------------|-------------------|------|----------------|
 | **Approve IMS Policies** | A | C | S | S | S | S | - |
 | **Approve IMS Objectives** | A | C | S | S | S | S | I |

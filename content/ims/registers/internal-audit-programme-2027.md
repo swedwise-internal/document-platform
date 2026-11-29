@@ -96,7 +96,7 @@ SW-IMS-PRO-003 section 6.1 requires all processes to be audited in each cycle.
 |---|---|---|---|
 | Top management (no unit) | CEO | strategic-planning, management-review, communication (owner proposed) | 3 |
 | Operations | COO | risk-management, context-and-interested-parties, compliance-obligations, monitoring-and-measurement, internal-audit, nonconformity-and-corrective-action, document-control, it-infrastructure | 8 |
-| Operations | Head of PMO & Continuous Improvement | continual-improvement, customer-feedback | 2 |
+| Operations | COO (Quality Lead) | continual-improvement, customer-feedback | 2 |
 | Professional Services | CSO | customer-onboarding, project-delivery, saas-service-delivery, support-and-incidents, competence-and-training, resource-allocation | 6 |
 | Sales & Marketing | CCO | sales, account-management, partners-and-vendors | 3 |
 | Finance | CFO | invoicing-and-finance, procurement-and-suppliers, emergency-preparedness | 3 |
@@ -152,8 +152,8 @@ lead more than four [to confirm: limit] so that consulting work is not crowded o
 | 9 | nonconformity-and-corrective-action | COO | **High** | Two procedures described the same process; merged into SW-IMS-PRO-005 as a proposal on 2026-10-29, not yet confirmed. Every other audit's findings depend on it working | A-2027-01 (Q1, choice of procedure), A-2027-12 (Q4) |
 | 10 | document-control | COO | **High** | All 128 IMS documents are drafts with `[TBD]` dates, so nothing is controlled yet. A certification auditor looks here first | A-2027-01 (Q1 readiness), A-2027-09 (Q3) |
 | 11 | it-infrastructure | COO | **High** | Customer and employee information. ISO 27001 controls sit here. The owner is also the proposed CISO, so there is no second line inside Operations | A-2027-03 (Q2), A-2027-14 (Q4) |
-| 12 | continual-improvement | Head of PMO | Low | Depends on records the other processes produce. The improvement register SW-IMS-REG-005 does not exist | A-2027-10 (Q3) |
-| 13 | customer-feedback | Head of PMO | Medium | No survey is run and the complaint register is a form only. It faces the customer | A-2027-10 (Q3) |
+| 12 | continual-improvement | COO | Low | Depends on records the other processes produce. The improvement register SW-IMS-REG-005 does not exist | A-2027-10 (Q3) |
+| 13 | customer-feedback | COO | Medium | No survey is run and the complaint register is a form only. It faces the customer | A-2027-10 (Q3) |
 | 14 | sales | CCO | Medium | No procedure, but the work runs in the hub (deal, quote, locked quote versions, contract), which gives good records | A-2027-06 (Q2) |
 | 15 | account-management | CCO | Low | No procedure. Records in HubSpot and the hub's customer register | A-2027-06 (Q2) |
 | 16 | partners-and-vendors | CCO | Medium | No procedure. Partners and vendors (OpenText, Salesforce and others) shape what we sell and how customer information is handled. The policies do not yet separate partners from ordinary suppliers | A-2027-06 (Q2) |

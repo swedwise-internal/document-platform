@@ -21,8 +21,8 @@ related_documents:
 **Document ID**: SW-QMS-ROLE-001-v1.1
 **Effective Date**: [TBD]
 **Review Date**: [TBD]
-**Reports to**: COO
-**Held by**: Head of PMO & Continuous Improvement (Operations)
+**Reports to**: CEO
+**Held by**: COO (Operations), decided by the CEO 2026-11-29
 
 ## Role Summary
 

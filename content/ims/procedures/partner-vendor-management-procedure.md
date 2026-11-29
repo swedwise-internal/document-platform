@@ -78,7 +78,7 @@ assessment itself, which is done under SW-ISMS-PRO-008 Supplier Security Assessm
 | **Business developer** | Proposes new partners and offerings |
 | **CSO / group managers** | Plan and follow the certifications the programmes require (SW-IMS-PRO-012); select subcontractor people with delivery |
 | **CFO** | Checks payment terms and financial standing; pays vendor invoices; owns the supplier number in Fortnox |
-| **CISO (COO, proposed)** | Assesses vendors and subcontractors that handle Swedwise's or customers' information (SW-ISMS-PRO-008) |
+| **CISO (COO)** | Assesses vendors and subcontractors that handle Swedwise's or customers' information (SW-ISMS-PRO-008) |
 | **Environmental Lead (CFO)** | Advises on environmental criteria for vendors with significant aspects (e.g. data centres) |
 
 ## 5. Procedure
