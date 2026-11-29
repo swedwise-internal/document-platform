@@ -598,7 +598,7 @@ Roles marked *proposed* are not yet decided by top management. One job can hold 
 #### 4.2.4 Quality Lead
 
 **Current Assignee**: COO (Operations), decided by the CEO 2026-11-29
-**Reports to**: COO
+**Reports to**: CEO
 **Time Allocation**: [TBD - e.g., 20-30%]
 
 **Responsibilities**:
