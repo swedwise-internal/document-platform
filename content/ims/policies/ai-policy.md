@@ -2,12 +2,12 @@
 document_id: SW-IMS-POL-007
 title: AI and Generative AI Policy
 doc_type: policy
-version: "1.0"
-status: published
+version: "1.1"
+status: draft
 classification: internal
-owner: "[TBD: the AI governance role, section 12]"
-effective_date: "2026-04-21"
-review_date: "2027-04-21"
+owner: "COO (AI governance, section 12; prepared on the CEO's instruction 2026-11-29)"
+effective_date: "[TBD]"
+review_date: "[TBD]"
 standard:
   - ISO/IEC 42001
   - ISO 27001
@@ -20,9 +20,10 @@ related_documents:
 
 # AI and Generative AI Policy
 
-This is Swedwise's AI policy, version 1.0 of 21 April 2026, as published in *Swedwise interndokumentation*,
-`Dokument/AI in Swedwise/Swedwise Generative AI Policy` (PDF and Word). Sections 1–12 carry its text
-unchanged. Its practical companion is *ChatGPT Business — Practical and Responsible Usage* (version 1.0,
+This is the draft of version 1.1 of Swedwise's AI policy. Version 1.0 of 21 April 2026, as published in
+*Swedwise interndokumentation*, `Dokument/AI in Swedwise/Swedwise Generative AI Policy` (PDF and Word), stays in
+force until 1.1 is approved. Sections 1–11 carry its text unchanged; section 12 names the AI governance role
+(the only change in 1.1). Its practical companion is *ChatGPT Business — Practical and Responsible Usage* (version 1.0,
 2 March 2026, same folder). Section 13 places the policy in the IMS and lists what ISO/IEC 42001 asks of
 an AI policy that version 1.0 does not yet say. Section 13 is not part of the published policy.
 
@@ -181,9 +182,13 @@ tools must be reported immediately.
 
 ## 12. Governance and Review
 
-Swedwise shall designate a responsible role for AI governance. This role is responsible for maintaining this
-policy, monitoring regulatory developments, evaluating new AI tools, and ensuring continued alignment with
-legal and contractual requirements.
+The COO is responsible for AI governance. The COO maintains this policy and the register of approved AI tools
+and uses, monitors regulatory developments, evaluates new AI tools and uses, coordinates assessments with the
+Privacy Lead and the product owners, ensures continued alignment with legal and contractual requirements, and
+reports decisions and follow-up to management. Each decision on a tool or a use records the use case, the data
+classes allowed, the supplier terms, the owner, the date and the follow-up. Specialist roles keep their own
+mandates: a product owner's release assessment of an AI system Swedwise builds (obligation CO-021) is not
+replaced by an internal tool approval.
 
 This policy shall be reviewed at least annually or whenever significant technological, regulatory, or
 organisational changes occur.
@@ -224,3 +229,4 @@ the text of the standard is not reproduced.
 |---|---|---|---|---|
 | 1.0 | 2026-04-21 | Swedwise | First version, published in Swedwise interndokumentation | Not recorded in the sources read (2026-11-02) |
 | 1.0 (IMS copy) | 2026-11-02 | IMS Owner (draft prepared for review) | Taken into the IMS unchanged; section 13 added | [TBD] |
+| 1.1 (draft) | 2026-11-29 | Claude for the IMS Owner | Section 12: the COO is the AI governance role (prepared on the CEO's instruction 2026-11-29, «Ja, bered ändringarna»); the role's duties and what a tool decision records. 1.0 stays in force until 1.1 is approved | [TBD] |
