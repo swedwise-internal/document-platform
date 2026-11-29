@@ -695,7 +695,7 @@ A: Yes, but create a guest network for family devices (separate from your work d
 A: Use mobile hotspot as backup. If prolonged outage, contact manager about working from co-working space or Swedwise office.
 
 **Q: Can I use my personal laptop for work?**
-A: Only for accessing email/calendar via Outlook app. Don't store customer data or access production systems. Use company laptop for work.
+A: No. A personal computer gets no work access, not even for e-mail (SW-ISMS-POL-007 9.3; Storskogen Information security policy 2025-11-04, 4.5). Use your company laptop. On a personal phone, e-mail and calendar are allowed only through the company-managed app once IT has verified that the configuration keeps no company data on the phone, including offline copies and caches; until then, use a company phone.
 
 **Q: What if family member accidentally sees confidential information on my screen?**
 A: Remind them not to share. If it's highly sensitive (e.g., credentials), report to CISO. Lock screen in future to prevent.

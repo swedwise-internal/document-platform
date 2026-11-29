@@ -48,23 +48,23 @@ This guideline applies to:
 
 ### Personal Devices (BYOD - Bring Your Own Device)
 
-**Allowed for:**
-- Email access (Outlook mobile app)
-- Calendar and contacts
-- Teams/Slack messaging
-- Limited business applications (with approval)
+The rule is set in the Classification Policy SW-ISMS-POL-007 9.3, which follows the Storskogen Information security
+policy 2025-11-04, 4.5: Swedwise and customer information is never stored on a personal device.
 
-**Not Allowed for:**
-- Storing customer data locally
-- Accessing production systems (SaaS platform)
-- Development work
-- Confidential document storage
+- **Personal computers**: No work access, for any service.
+- **Personal phones**: E-mail and calendar only, through the company-managed app, and only after IT has verified that
+  the approved configuration prevents persistent storage of company data on the phone, including offline copies and
+  caches, as well as exporting or moving data outside the managed app. No such configuration has been verified yet
+  (2026-11-29); until it is, use a company phone. Contacts, Teams, Slack and other business apps are not allowed on a
+  personal phone.
+- **Restricted information**: Only on Swedwise's devices.
+- **Exceptions**: Only the group's board decides an exception, in writing.
 
-**Requirements:**
-- Must meet minimum security standards (see below)
-- IT may require enrollment in mobile device management (MDM)
-- Swedwise reserves right to wipe company data remotely
-- User owns device, but agrees to security controls
+**Requirements for a personal phone with the managed app:**
+- Must meet the minimum security requirements below
+- Enrollment of the app (or the device) in mobile device management as IT requires
+- Swedwise may wipe the company data in the managed app remotely
+- User owns device, but agrees to these security controls
 
 ## Security Requirements by Device Type
 
@@ -113,16 +113,18 @@ This guideline applies to:
 
 ### Personal Devices (BYOD)
 
+Personal computers are not used for work (SW-ISMS-POL-007 9.3). For a personal phone:
+
 **Minimum Security Requirements:**
 - Screen lock (PIN, password, or biometric)
 - Operating system up-to-date
-- Only access email/calendar via approved apps (Outlook mobile app)
+- Only access email/calendar via the company-managed app IT has verified (SW-ISMS-POL-007 9.3)
 - Accept mobile device management (MDM) enrollment if required by IT
 - Agree to remote wipe of company data if device is lost or stolen
 - Agree not to jailbreak/root device
 
 **Not Permitted on BYOD:**
-- Storing customer data locally
+- Storing any Swedwise or customer data on the device
 - Accessing SaaS platform or production systems
 - Development tools or environments
 - Confidential document storage (use company laptop)
@@ -170,7 +172,6 @@ Full-disk encryption protects all data on a device by encrypting the entire hard
 | Device Type | Lock Method | Auto-Lock Time | Minimum Strength |
 |-------------|-------------|----------------|------------------|
 | Company Laptop | Password/PIN + Biometric (optional) | 5 min (3 min at customer sites) | 12+ character password or 6+ digit PIN |
-| Personal Laptop (BYOD) | Password/PIN | 5 min | 8+ characters |
 | Company Smartphone | PIN/Password + Biometric | 1 min | 6+ digits |
 | Personal Smartphone (BYOD) | PIN/Password/Biometric | 2 min | 6+ digits |
 | Tablet | PIN/Password + Biometric | 2 min | 6+ digits |
@@ -692,7 +693,7 @@ Mobile Device Management (MDM) is software that allows IT to:
 ## Frequently Asked Questions
 
 **Q: Can I use my personal laptop for work?**
-A: Only for accessing email/calendar via approved apps. Don't store customer data or access production systems. Use company laptop for work.
+A: No. A personal computer gets no work access, not even for e-mail (SW-ISMS-POL-007 9.3; Storskogen Information security policy 2025-11-04, 4.5). Use your company laptop. On a personal phone, e-mail and calendar are allowed only through the company-managed app once IT has verified that the configuration keeps no company data on the phone, including offline copies and caches; until then, use a company phone.
 
 **Q: Can I install games on my company laptop?**
 A: No. Company laptops are for business use only. Use personal devices for gaming.

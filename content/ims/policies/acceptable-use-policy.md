@@ -109,7 +109,7 @@ Swedwise-provided devices (laptops, phones, tablets):
 - Installing unauthorized software or circumventing security controls
 - Storing illegal, offensive, or inappropriate content
 - Using devices for commercial personal business or competing interests
-- Tampering with security settings or removing security software, including antimalware protection, which must be present and active on every device and system (Storskogen Information security policy 2024-11-06, 4)
+- Tampering with security settings or removing security software, including antimalware protection, which must be present and active on every device and system (Storskogen Information security policy 2025-11-04, 4)
 - Connecting to untrusted or malicious networks
 
 **Responsibilities:**
@@ -129,7 +129,7 @@ Corporate and BYOD mobile devices accessing Swedwise data:
 - Remote wipe capability enabled for corporate devices
 - Operating system and apps kept current
 - Only download apps from official app stores
-- Protection against malicious code (antimalware) installed and active; this applies to all devices and systems without exception (Storskogen Information security policy 2024-11-06, 4)
+- Protection against malicious code (antimalware) installed and active; this applies to all devices and systems without exception (Storskogen Information security policy 2025-11-04, 4)
 
 **Cautions:**
 - Avoid using public charging stations (risk of data theft)
@@ -270,11 +270,11 @@ Employees should remember:
 ### 7.1 Software Installation
 
 **Corporate Devices:**
-- New software must be approved by the employee's nearest manager before it is installed, and installed via authorized channels (Storskogen Information security policy 2024-11-06, 4.4)
+- New software must be approved by the employee's nearest manager before it is installed, and installed via authorized channels (Storskogen Information security policy 2025-11-04, 4.4)
 - Only licensed, authorized software permitted
 - No pirated, cracked, or unauthorized software
 - No installation of software that circumvents security controls
-- File-sharing tools (including peer-to-peer applications) may be downloaded, installed or used only when approved by the IT Manager (Storskogen Information security policy 2024-11-06, 4.4)
+- File-sharing tools (including peer-to-peer applications) may be downloaded, installed or used only when approved by the IT Manager (Storskogen Information security policy 2025-11-04, 4.4)
 - The IT Manager may restrict which programs and apps are allowed on Swedwise's computers and mobile phones; a manager's approval does not override such a restriction
 
 **Licensing:**
@@ -587,7 +587,7 @@ The goal is education and prevention for unintentional violations, with stronger
 
 ### 14.1 Exceptions
 
-A deviation from a Storskogen group policy (IT policy, Information security policy or IT continuity policy, 2024-11-06) requires a written, documented decision by the Storskogen board (Storskogen IT policy 2024-11-06, 5; Storskogen Information security policy 2024-11-06, 6). This applies to, among others, the ban on storing company data on private computers, antimalware on all devices and systems, manager approval of new software and the IT Manager's approval of file-sharing tools. Managers, IT Operations, the CISO and the CEO can grant exceptions only from the rules Swedwise has added on top of the group policies, under the conditions in the Information Security Policy (SW-ISMS-POL-001, section 7).
+A deviation from a Storskogen group policy (IT policy, Information security policy or IT continuity policy, 2025-11-04) requires a written, documented decision by the Storskogen board (Storskogen IT policy 2025-11-04, 5; Storskogen Information security policy 2025-11-04, 6). This applies to, among others, the ban on storing company data on private computers, antimalware on all devices and systems, manager approval of new software and the IT Manager's approval of file-sharing tools. Managers, IT Operations, the CISO and the CEO can grant exceptions only from the rules Swedwise has added on top of the group policies, under the conditions in the Information Security Policy (SW-ISMS-POL-001, section 7).
 
 ## 15. Policy Acknowledgment
 
@@ -602,7 +602,7 @@ Acknowledgment required:
 - Annually as part of policy refresh
 - After significant policy updates
 
-The annual acknowledgment also confirms that the employee has read, during the past year, the IT, information security and continuity policies that apply to Swedwise: Swedwise's Information Security Policy (SW-ISMS-POL-001), Business Continuity Policy (SW-IMS-POL-005) and this policy, and the Storskogen group's IT policy, Information security policy and IT continuity policy (2024-11-06), which the group asks employees to read annually (Storskogen IT policy 2024-11-06, 1.1; Storskogen Information security policy 2024-11-06, 1.1; Storskogen IT continuity policy 2024-11-06, 1.1). The CEO makes these policies available to everyone they apply to; the records are kept as described in the Leadership chapter of the IMS manual (SW-IMS-MAN-005).
+The annual acknowledgment also confirms that the employee has read, during the past year, the IT, information security and continuity policies that apply to Swedwise: Swedwise's Information Security Policy (SW-ISMS-POL-001), Business Continuity Policy (SW-IMS-POL-005) and this policy, and the Storskogen group's IT policy, Information security policy and IT continuity policy (2025-11-04), which the group asks employees to read annually (Storskogen IT policy 2025-11-04, 1.1; Storskogen Information security policy 2025-11-04, 1.1; Storskogen IT continuity policy 2025-11-04, 1.1). The CEO makes these policies available to everyone they apply to; the records are kept as described in the Leadership chapter of the IMS manual (SW-IMS-MAN-005).
 
 ## 16. Related Documents
 
