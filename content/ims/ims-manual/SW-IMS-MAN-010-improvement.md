@@ -666,7 +666,7 @@ Swedwise captures and shares knowledge to enable learning and improvement:
 
 **Forms**:
 - SW-IMS-FRM-002: Improvement Suggestion Form
-- SW-IMS-FRM-003: Corrective Action Request (CAR) Form (CAR) Form
+- SW-IMS-FRM-003: Corrective Action Request (CAR) Form
 - SW-IMS-FRM-008: Nonconformity Register
 - SW-IMS-FRM-009: Improvement Register
 

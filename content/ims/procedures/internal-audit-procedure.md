@@ -535,7 +535,7 @@ If corrective actions are not completed within agreed timelines or are repeatedl
 - **SW-IMS-PRO-002** - Risk Assessment Procedure
 - **SW-IMS-PRO-004** - Management Review Procedure
 - **SW-IMS-PRO-005** - Nonconformity and Corrective Action Procedure
-- **SW-IMS-FRM-003** - Corrective Action Request (CAR) Form (CAR) Form
+- **SW-IMS-FRM-003** - Corrective Action Request (CAR) Form
 - **ISO 19011:2018** - Guidelines for auditing management systems
 
 ## 16. Continuous Improvement

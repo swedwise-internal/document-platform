@@ -246,8 +246,8 @@ related_documents:                 # Related document IDs
 
 **Step 4: Final Approval**
 - Document Owner submits to Document Approver:
-  - **Policies**: Require Management Team approval
-  - **Procedures, Guidelines**: Require IMS Owner approval
+  - **IMS manual and policies**: Approved by the CEO (first assessment 2026-11-16, item 5a)
+  - **Procedures, instructions and guidelines**: Approved by the process owner (same item)
   - **Role Descriptions**: Require relevant manager + IMS Owner approval
   - **Forms, Registers**: Require IMS Owner approval
   - **Training Materials**: Require IMS Owner + subject matter lead approval
