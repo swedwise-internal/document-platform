@@ -136,6 +136,8 @@ The Privacy Lead has authority to:
 The **CFO** is the Privacy Lead's stand-in (owner 2026-10-29) and takes over during absence, including the decision on
 breach notifications within the 72 hours. The stand-in is never the CISO.
 
+**When the CEO acts as CISO.** The CEO deputises for the CISO (CEO 2026-11-29). For as long as the CEO acts as CISO, the CFO holds the Privacy Lead's duties as above, so one person never holds both roles at once. The CEO records the start and the end of the cover in a message to security@swedwise.se and privacy@swedwise.se (the shared mailboxes that receive incidents and privacy matters), so whoever reports an incident or a breach can see who is responsible now.
+
 ## Document Control
 
 | Version | Date | Author | Changes |

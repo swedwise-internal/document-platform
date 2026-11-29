@@ -345,6 +345,7 @@ The CISO's performance is evaluated based on:
 
 - **Role**: the CEO (decided by the CEO 2026-11-29); while the CEO acts as CISO, Privacy Lead matters go to the CFO, the Privacy Lead's stand-in, so the two roles are never held by one person at once
 - **Purpose**: Acts as CISO during absence (vacation, illness)
+- **Record**: The CEO records the start and the end of the cover in a message to security@swedwise.se and privacy@swedwise.se (the shared mailboxes that receive incidents and privacy matters), so whoever reports an incident or a breach can see who is responsible now. While the cover lasts, the CFO holds the Privacy Lead's duties (privacy-lead-role, Delegation and Backup)
 - **Authority**: Full CISO authority during designated periods
 - **Competency**: Should receive similar training and knowledge transfer
 
