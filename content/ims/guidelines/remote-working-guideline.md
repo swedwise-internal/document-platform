@@ -457,7 +457,7 @@ This guideline applies to all Swedwise staff working remotely in:
 - Follow customer's data classification (usually Confidential or higher)
 - Don't mix customer data with Swedwise internal data
 - Store customer data per customer's requirements (usually their systems only)
-- Don't copy customer data to personal devices or Swedwise systems (unless authorized)
+- Never copy customer data to a personal device (SW-ISMS-POL-007 9.3); copy it to Swedwise systems only when authorized
 - Return or delete customer data when project ends
 
 **End of Day:**

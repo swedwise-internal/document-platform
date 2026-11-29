@@ -139,21 +139,17 @@ Corporate and BYOD mobile devices accessing Swedwise data:
 
 ### 4.3 Personal Devices (BYOD)
 
-Company information and data must never be stored on a private computer (Storskogen Information security policy 2024-11-06, 4.5). All company data is stored on central storage administered by Swedwise or in the support systems Swedwise provides.
+Company and customer information is never stored on a personal device (Storskogen Information security policy 2025-11-04, 4.5). Swedwise applies the group rule to all personal devices, not only to personal computers. Which devices, services and data classes are allowed, and what IT must verify first, is set in the Classification Policy SW-ISMS-POL-007 9.3. In short:
 
-Personal devices (for example a private phone) may access Swedwise resources only through company-managed applications that do not store company data locally on the device, and only when:
-
-- Explicitly permitted for specific services (e.g., email on personal phone)
-- Device meets minimum security requirements
-- User agrees to security controls and monitoring
-- Segregation between personal and business data is maintained
-- Device can be remotely wiped of corporate data if lost or user departs
+- **Personal computers**: No work access.
+- **Personal phones**: E-mail and calendar only, through a company-managed app. A personal phone may be used for e-mail and calendar only after the IT Manager has verified that the approved configuration prevents persistent storage of company data on the device, including offline copies and caches, as well as exporting or moving data outside the managed app. If this cannot be verified, a company phone is used.
+- **Restricted information**: Only on Swedwise's devices.
+- **Exceptions**: Only the group's board decides an exception from the group rule, in writing; no one at Swedwise can grant one.
 
 **Restrictions:**
-- Personal devices may not store company information or data locally; access is only through managed apps as above, and no approval can permit local storage on a private computer
-- Swedwise reserves right to remove corporate data from personal devices
+- Swedwise reserves the right to remove corporate data from a personal phone that uses the managed app
 - Swedwise is not responsible for personal data loss during security actions
-- Device must comply with email retention and legal hold requirements
+- The managed app must comply with email retention and legal hold requirements
 
 Users should carefully consider privacy implications before using personal devices for work.
 
@@ -641,6 +637,7 @@ The annual acknowledgment also confirms that the employee has read, during the p
 |---------|------|--------|---------|-------------|
 | 1.0 | [TBD] | [TBD - CISO name] | Initial policy creation | [TBD - CEO name] |
 | 1.1 | 2026-11-02 | IMS Owner (draft prepared for review) | Aligned with Storskogen group policies 2024-11-06: antimalware on all devices and systems (4.1, 4.2); no company data on private computers, personal devices only through managed apps without local storage (4.3, 8.2); new software approved by the nearest manager, file-sharing tools only with IT Manager approval, IT Manager may restrict allowed apps (7.1); group-policy deviations need a written Storskogen board decision (13, 14.1); annual acknowledgment covers the IT, information security and continuity policies (15) | [TBD] |
+| 1.1 (amended) | 2026-11-29 | Claude for the IMS Owner | 4.3 follows the group rule for all personal devices and points to SW-ISMS-POL-007 9.3: no work access from personal computers, e-mail and calendar on a personal phone only after IT has verified no persistent storage, Restricted only on Swedwise's devices, exceptions only by the group's board | [TBD] |
 
 **Next Review Date**: [TBD - typically 12 months from effective date]
 
