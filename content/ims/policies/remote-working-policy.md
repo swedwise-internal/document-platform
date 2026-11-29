@@ -149,7 +149,7 @@ Remote work involves heightened security considerations:
 
 #### Device Security
 - **Company Devices**: Use company-issued, managed devices for accessing company systems and data
-- **Personal Devices**: Personal devices may access company email/calendar only, subject to [TBD - MDM/security requirements]
+- **Personal Devices**: Personal devices may access company e-mail and calendar only, through a company-managed app the IT Manager has verified keeps the data inside the managed environment; nothing is stored on the device (SW-ISMS-POL-007 9.3; Storskogen Information security policy 2025-11-04, 4.5)
 - **Security Software**: Antivirus, firewall, and security updates maintained (automatic on company devices)
 - **Encryption**: Full disk encryption enabled on all devices with company data
 - **Screen Locks**: Automatic screen lock after [TBD - e.g., 10 minutes] of inactivity

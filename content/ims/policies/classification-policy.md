@@ -2,14 +2,12 @@
 document_id: SW-ISMS-POL-007
 title: Information Classification Policy
 doc_type: policy
-version: "1.1"
-status: approved
+version: "1.2"
+status: draft
 classification: internal
 owner: CISO
-effective_date: "2026-11-17"
-review_date: "2027-11-17"
-approved_by: "Jonas Kallin, CEO"
-approved_date: "2026-11-17"
+effective_date: "[TBD]"
+review_date: "[TBD]"
 standard:
   - ISO 27001
 related_documents:
@@ -263,7 +261,7 @@ The CISO is responsible for:
 - **Electronic**:
   - Stored only on Swedwise-approved, access-controlled systems
   - Encrypted at rest (full disk encryption minimum; file-level encryption for highly sensitive)
-  - Not stored on personal devices unless MDM-managed with encryption
+  - Never stored on a personal device (Storskogen Information security policy 2025-11-04, 4.5); no exception can be given locally
   - Cloud storage only on enterprise-approved platforms (no consumer services)
   - Databases with access controls and audit logging
 - **Paper**:
@@ -552,9 +550,12 @@ When working at customer locations:
 
 ### 9.3 Bring Your Own Device (BYOD)
 
-- **Public/Internal**: May be accessed on personal devices with reasonable security (passcode, updated OS)
-- **Confidential**: Only if device enrolled in MDM with encryption, remote wipe, and access controls
-- **Restricted**: Not permitted on BYOD devices without explicit CISO approval
+Swedwise and customer information is never stored on a personal device (Storskogen Information security policy 2025-11-04, 4.5). An exception from the group rule is decided only by the group's board in writing (same policy, 6); the CISO cannot grant one.
+
+- **Personal computers**: No work access. Work is done on Swedwise's computers.
+- **Personal phones**: E-mail and calendar only, through a company-managed app that keeps the data inside the managed environment (no copy, export or move to other apps). The app is allowed only once the IT Manager has verified that protection for the platform; otherwise a company phone is needed.
+- **Confidential**: Shown on a personal phone only as far as the verified app configuration and the customer agreement allow.
+- **Restricted**: Only on Swedwise's devices.
 
 ### 9.4 Printing and Physical Handling
 
@@ -621,7 +622,7 @@ All violations are investigated and addressed per SW-ISMS-POL-006 HR Security Po
 
 ### CISO
 
-**Held by**: COO (proposed) (SW-ISMS-ROLE-001; SW-IMS-MAN-005 4.1.2). Who holds the job is recorded in the HR and identity records.
+**Held by**: COO (decided by the CEO 2026-11-29) (SW-ISMS-ROLE-001; SW-IMS-MAN-005 4.1.2). Who holds the job is recorded in the HR and identity records.
 
 Responsibilities:
 - Maintain and communicate this classification policy
@@ -705,6 +706,7 @@ This policy is:
 | 1.0 | 2025-12-15 | IMS Owner | Initial policy creation | — |
 | 1.1 | 2026-11-16 | IMS Owner | Filled in for Swedwise: all placeholders replaced | — |
 | 1.1 | 2026-11-17 | Jonas Kallin, CEO | Approved for use (retention schedule and log retention set as built) | Jonas Kallin, CEO |
+| 1.2 | 2026-11-29 | IMS Owner | Personal devices follow the group rule: no storage, no work access from personal computers, e-mail and calendar on a personal phone only through a verified managed app, Restricted only on Swedwise's devices (5.3 and 9.3; the CEO 2026-11-29: the rule was never run, so practice does not change). CISO = COO, decided | — |
 
 **Next Review Date**: 12 months from the effective date
 
