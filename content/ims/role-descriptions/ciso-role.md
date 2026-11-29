@@ -343,7 +343,7 @@ The CISO's performance is evaluated based on:
 
 ### Deputy CISO
 
-- **Role**: [TBD - Name to be assigned by management]
+- **Role**: the CEO (decided by the CEO 2026-11-29); while the CEO acts as CISO, Privacy Lead matters go to the CFO, the Privacy Lead's stand-in, so the two roles are never held by one person at once
 - **Purpose**: Acts as CISO during absence (vacation, illness)
 - **Authority**: Full CISO authority during designated periods
 - **Competency**: Should receive similar training and knowledge transfer

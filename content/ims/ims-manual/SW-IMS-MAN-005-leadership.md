@@ -927,7 +927,7 @@ Columns name the IMS role and, in brackets, the job that holds it (4.1.2). Where
 - Critical contacts and information documented for continuity
 
 **Examples**:
-- Deputy CISO: [to confirm: which job deputises for the CISO] acts as CISO during absence
+- Deputy CISO: the CEO (decided by the CEO 2026-11-29); while the CEO acts as CISO, Privacy Lead matters go to the CFO, the Privacy Lead's stand-in, so the two roles are never held by one person at once; acts as CISO during absence
 - Internal Auditor Backup: Multiple auditors trained to ensure audit program continuity
 
 ### 4.5 Role Descriptions
