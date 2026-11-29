@@ -548,10 +548,10 @@ External documents are created outside Swedwise but used within the IMS, includi
 
 | Role | Responsibilities |
 |------|------------------|
-| **IMS Owner** | - Maintain this procedure<br>- Assign document IDs<br>- Maintain Document Register<br>- Monitor review dates and enforce deadlines<br>- Approve procedures, guidelines, forms<br>- Coordinate document reviews<br>- Manage access controls<br>- Ensure compliance with this procedure |
+| **IMS Owner** | - Maintain this procedure<br>- Assign document IDs<br>- Maintain Document Register<br>- Monitor review dates and enforce deadlines<br>- Approve forms and registers<br>- Coordinate document reviews<br>- Manage access controls<br>- Ensure compliance with this procedure |
 | **Document Owner** | - Create and maintain assigned documents<br>- Ensure content accuracy and currency<br>- Coordinate reviews and approvals<br>- Respond to change requests<br>- Conduct periodic reviews<br>- Update documents as needed<br>- Communicate changes to affected staff |
-| **Document Approver** | - Review documents for approval<br>- Ensure documents meet requirements<br>- Provide approval or rejection with rationale<br>- Approve changes to controlled documents |
-| **Management Team** | - Approve policies<br>- Allocate resources for document management<br>- Review document control effectiveness in management review |
+| **Document Approver** | - The CEO for the IMS manual and policies; the process owner for procedures, instructions and guidelines (first assessment 2026-11-16, item 5a)<br>- Review documents for approval<br>- Ensure documents meet requirements<br>- Provide approval or rejection with rationale<br>- Approve changes to controlled documents |
+| **Management Team** | - Review the IMS manual and policies before the CEO approves them<br>- Allocate resources for document management<br>- Review document control effectiveness in management review |
 | **Subject Matter Experts** | - Participate in document reviews<br>- Provide technical input<br>- Validate accuracy of content |
 | **All Employees** | - Use current, approved documents<br>- Follow documented procedures<br>- Submit improvement suggestions<br>- Report issues with documents<br>- Participate in document reviews when requested |
 
