@@ -1,0 +1,4 @@
+# Files written by a tool, not by hand: GitHub collapses them in PR diffs (rule in the workspace CLAUDE.md).
+apps/mermaid-editor/.svelte-kit/** linguist-generated
+apps/mermaid-editor/docs/** linguist-generated
+apps/web/next-env.d.ts linguist-generated
