@@ -79,7 +79,7 @@ SW-IMS-PRO-003 section 6.1 requires all processes to be audited in each cycle.
    project managers (Operations) run project delivery, which the CSO owns, so they do not audit project
    delivery or customer onboarding. A consultant who did presale on a deal does not audit sales records that
    include that deal.
-3. **The COO does not audit.** The COO is the IMS Owner, owns 8 of the 26 processes (and is proposed as CISO),
+3. **The COO does not audit.** The COO is the IMS Owner, owns 8 of the 26 processes (and is the CISO),
    and manages this programme. SW-IMS-PRO-003 section 5.2 already bars the IMS Owner from auditing document
    control and the overall IMS.
 4. **The CEO does not audit.** The CEO chairs the management review and owns the top-management processes.
@@ -151,7 +151,7 @@ lead more than four [to confirm: limit] so that consulting work is not crowded o
 | 8 | internal-audit | COO | Medium | Can only be audited once this programme has run | A-2027-12 (Q4) |
 | 9 | nonconformity-and-corrective-action | COO | **High** | Two procedures described the same process; merged into SW-IMS-PRO-005 as a proposal on 2026-10-29, not yet confirmed. Every other audit's findings depend on it working | A-2027-01 (Q1, choice of procedure), A-2027-12 (Q4) |
 | 10 | document-control | COO | **High** | All 128 IMS documents are drafts with `[TBD]` dates, so nothing is controlled yet. A certification auditor looks here first | A-2027-01 (Q1 readiness), A-2027-09 (Q3) |
-| 11 | it-infrastructure | COO | **High** | Customer and employee information. ISO 27001 controls sit here. The owner is also the proposed CISO, so there is no second line inside Operations | A-2027-03 (Q2), A-2027-14 (Q4) |
+| 11 | it-infrastructure | COO | **High** | Customer and employee information. ISO 27001 controls sit here. The owner is also the CISO, so there is no second line inside Operations | A-2027-03 (Q2), A-2027-14 (Q4) |
 | 12 | continual-improvement | COO | Low | Depends on records the other processes produce. The improvement register SW-IMS-REG-005 does not exist | A-2027-10 (Q3) |
 | 13 | customer-feedback | COO | Medium | No survey is run and the complaint register is a form only. It faces the customer | A-2027-10 (Q3) |
 | 14 | sales | CCO | Medium | No procedure, but the work runs in the hub (deal, quote, locked quote versions, contract), which gives good records | A-2027-06 (Q2) |

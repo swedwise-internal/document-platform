@@ -464,7 +464,7 @@ Management team: CEO, COO, CFO, CSO, CCO
 | Asset Owner | The unit head who owns the asset | Each unit | SW-ISMS-ROLE-002 |
 | All employees | Everyone | All units | SW-IMS-ROLE-009 |
 
-Roles marked *proposed* are not yet decided by top management. One job can hold several IMS roles; where it does (the COO as IMS Owner, IT Manager and proposed CISO), the holder records each role's decisions in that role's name. **The Privacy Lead and the CISO are never held by the same person** (owner, 2026-10-29).
+Roles marked *proposed* are not yet decided by top management. One job can hold several IMS roles; where it does (the COO as IMS Owner, IT Manager and CISO), the holder records each role's decisions in that role's name. **The Privacy Lead and the CISO are never held by the same person** (owner, 2026-10-29).
 
 ### 4.2 Key IMS Roles and Responsibilities
 
@@ -911,7 +911,7 @@ Key authorities within the IMS:
 
 **Security exceptions** in the matrix cover only Swedwise's own additional rules. A deviation from a Storskogen group policy (IT policy, Information security policy, IT continuity policy, 2024-11-06) needs a written decision by the Storskogen board, which no role at Swedwise can grant (SW-ISMS-POL-001, section 7).
 
-Columns name the IMS role and, in brackets, the job that holds it (4.1.2). Where one job holds two roles (the COO as IMS Owner and proposed CISO, or as unit head for Operations), the job acts in the role the row concerns.
+Columns name the IMS role and, in brackets, the job that holds it (4.1.2). Where one job holds two roles (the COO as IMS Owner and CISO, or as unit head for Operations), the job acts in the role the row concerns.
 
 ### 4.4 Delegation and Backup
 

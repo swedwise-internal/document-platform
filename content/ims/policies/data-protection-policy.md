@@ -2,14 +2,12 @@
 document_id: SW-ISMS-POL-004
 title: Data Protection Policy
 doc_type: policy
-version: "1.5"
-status: approved
+version: "1.6"
+status: draft
 classification: internal
 owner: Privacy Lead
-effective_date: "2026-11-17"
-review_date: "2027-11-17"
-approved_by: "Jonas Kallin, CEO"
-approved_date: "2026-11-17"
+effective_date: "[TBD]"
+review_date: "[TBD]"
 standard:
   - ISO 27001
 related_documents:
@@ -270,7 +268,7 @@ The Privacy Lead is not a Data Protection Officer under GDPR Articles 37–39. A
 
 ### 6.3a Chief Information Security Officer (CISO)
 
-**Held by**: COO (proposed) (SW-ISMS-ROLE-001)
+**Held by**: COO (decided by the CEO 2026-11-29) (SW-ISMS-ROLE-001)
 
 The CISO protects personal data as information: security controls, access, and the technical assessment of breaches. **The CISO and the Privacy Lead are never the same person.**
 
@@ -842,6 +840,7 @@ Data protection performance reviewed in management reviews:
 | 1.4 | 2026-11-16 | Claude for the IMS Owner | Breach reporting and the CISO contact point to security@swedwise.se (shared mailbox created 2026-11-16) instead of it@ and Slack or phone only | [TBD – CEO] |
 | 1.4 | 2026-11-17 | Jonas Kallin, CEO | Approved for use (retention schedule and log retention set as built) | Jonas Kallin, CEO |
 | 1.5 | 2026-11-17 | Jonas Kallin, CEO | Shared holiday list kept three previous holiday years, to see that holidays are shared fairly | Jonas Kallin, CEO |
+| 1.6 | 2026-11-30 | IMS Owner | The CISO role is held by the COO, decided by the CEO 2026-11-29; no other change. Version 1.5 stays in force until this version is approved | — |
 
 **Next Review Date**: 12 months from the effective date
 

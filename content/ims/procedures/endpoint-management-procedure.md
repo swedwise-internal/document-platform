@@ -2,14 +2,12 @@
 document_id: SW-ISMS-PRO-012
 title: Endpoint Management Procedure
 doc_type: procedure
-version: "1.3"
-status: approved
+version: "1.4"
+status: draft
 classification: internal
 owner: CISO
-effective_date: "2026-11-16"
-review_date: "2027-11-16"
-approved_by: "Jonas Kallin, CEO"
-approved_date: "2026-11-16"
+effective_date: "[TBD]"
+review_date: "[TBD]"
 standard:
   - ISO 27001
 related_documents:
@@ -47,7 +45,7 @@ Private computers are out of scope because company work on them is not allowed (
 
 ## 3. Roles
 
-The CISO and the IT Manager roles are both held by the COO (SW-IMS-MAN-005 4.1.2; CISO proposed).
+The CISO and the IT Manager roles are both held by the COO (SW-IMS-MAN-005 4.1.2; CISO decided by the CEO 2026-11-29).
 
 | Role | Responsibility |
 |---|---|
@@ -217,3 +215,4 @@ Source: CompanyIT guide `docs/guides/how-swedwise-it-works.md` v0.69.0, dated 20
 | 1.2 | 2026-11-12 | Claude for the IMS Owner | 6.2b device risk: at or under Medium, High non-compliant at once, no exceptions (owner 2026-11-12) | [TBD – CEO] |
 | 1.3 | 2026-11-12 | Claude for the IMS Owner | 6.3 CIT-BL04 rollout: report-only now, wave 1 2026-11-23, everyone 2026-12-01; non-enrollable computers (CEO's Fedora via an enrolled Windows VM), Workplace-registered computers, Macs (owner 2026-11-12) | [TBD – CEO] |
 | 1.3 | 2026-11-16 | Jonas Kallin, CEO | Approved for use | Jonas Kallin, CEO |
+| 1.4 | 2026-11-30 | IMS Owner | The CISO role is held by the COO, decided by the CEO 2026-11-29; no other change. Version 1.3 stays in force until this version is approved | — |

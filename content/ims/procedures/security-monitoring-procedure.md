@@ -2,14 +2,12 @@
 document_id: SW-ISMS-PRO-014
 title: Security Monitoring Procedure
 doc_type: procedure
-version: "1.2"
-status: approved
+version: "1.3"
+status: draft
 classification: internal
 owner: CISO
-effective_date: "2026-11-16"
-review_date: "2027-11-16"
-approved_by: "Jonas Kallin, CEO"
-approved_date: "2026-11-17"
+effective_date: "[TBD]"
+review_date: "[TBD]"
 standard:
   - ISO 27001
 related_documents:
@@ -44,7 +42,7 @@ alerts reach the CISO by e-mail and phone notification and are handled on a best
 
 | Role | Responsibility |
 |---|---|
-| **CISO** (the COO, proposed) | Watches the incident queue, triages, acts or escalates, runs the monthly review. |
+| **CISO** (the COO) | Watches the incident queue, triages, acts or escalates, runs the monthly review. |
 | **Deputy** (named by the CEO) | Covers the queue when the CISO is away; the absence is announced in Slack. |
 | **IT Manager** (the COO) | Configures the sources, notifications and, from 2027, Sentinel. |
 | **Privacy Lead** | Is told of every incident that may involve personal data. |
@@ -137,3 +135,4 @@ Source: CompanyIT guide `docs/guides/how-swedwise-it-works.md` v0.69.0, dated 20
 | 1.1 | 2026-11-07 | Claude for the IMS Owner | Rhythm: high-severity alerts on arrival (triage within 1 working day), queue weekly, vulnerabilities monthly (owner 2026-11-07); state section brought to CompanyIT 2026-11-06 | [TBD – CEO] |
 | 1.1 | 2026-11-16 | Jonas Kallin, CEO | Approved for use | Jonas Kallin, CEO |
 | 1.2 | 2026-11-17 | Jonas Kallin, CEO | Sentinel retention is its included 90 days; no further log storage is bought | Jonas Kallin, CEO |
+| 1.3 | 2026-11-30 | IMS Owner | The CISO role is held by the COO, decided by the CEO 2026-11-29; no other change. Version 1.2 stays in force until this version is approved | — |

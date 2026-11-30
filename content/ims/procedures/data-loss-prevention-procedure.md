@@ -2,14 +2,12 @@
 document_id: SW-ISMS-PRO-013
 title: Data Loss Prevention Procedure
 doc_type: procedure
-version: "1.0"
-status: approved
+version: "1.1"
+status: draft
 classification: internal
 owner: CISO
-effective_date: "2026-11-16"
-review_date: "2027-11-16"
-approved_by: "Jonas Kallin, CEO"
-approved_date: "2026-11-16"
+effective_date: "[TBD]"
+review_date: "[TBD]"
 standard:
   - ISO 27001
 related_documents:
@@ -47,7 +45,7 @@ On the computers, the USB write block (SW-ISMS-PRO-012 6.4) covers the main endp
 
 | Role | Responsibility |
 |---|---|
-| **CISO** (the COO, proposed) | Owns the policies; handles alerts and override reviews; runs the monthly review. |
+| **CISO** (the COO) | Owns the policies; handles alerts and override reviews; runs the monthly review. |
 | **IT Manager** (the COO) | Configures the policies in Microsoft Purview; changes them through change management. |
 | **Privacy Lead** | Is told of every alert that involves personal data and judges whether it is a personal data breach. |
 | **Everyone** | Reads the policy tip; overrides only with a true business reason; reports a mistake at once. |
@@ -148,3 +146,4 @@ Source: CompanyIT guide `docs/guides/how-swedwise-it-works.md` v0.69.0, dated 20
 |---|---|---|---|---|
 | 1.0 | 2026-11-05 | Claude for the IMS Owner | New: Purview DLP for Exchange, SharePoint and OneDrive, rollout, alerts, overrides, monthly review; for the commitment to Salesforce (TPSD-3520) | [TBD – CEO] |
 | 1.0 | 2026-11-16 | Jonas Kallin, CEO | Approved for use | Jonas Kallin, CEO |
+| 1.1 | 2026-11-30 | IMS Owner | The CISO role is held by the COO, decided by the CEO 2026-11-29; no other change. Version 1.0 stays in force until this version is approved | — |

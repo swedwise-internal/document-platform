@@ -2,14 +2,12 @@
 document_id: SW-ISMS-PRO-009
 title: Security Awareness Training Procedure
 doc_type: procedure
-version: "1.1"
-status: approved
+version: "1.2"
+status: draft
 classification: internal
 owner: CISO
-effective_date: "2026-11-16"
-review_date: "2027-11-16"
-approved_by: "Jonas Kallin, CEO"
-approved_date: "2026-11-16"
+effective_date: "[TBD]"
+review_date: "[TBD]"
 standard:
   - ISO 27001
 related_documents:
@@ -41,7 +39,7 @@ are invited to the annual session.
 
 ## 3. Roles
 
-The CISO role is held by the COO (proposed, SW-IMS-MAN-005 4.1.2).
+The CISO role is held by the COO (SW-IMS-MAN-005 4.1.2; decided by the CEO 2026-11-29).
 
 | Role | Responsibility |
 |---|---|
@@ -179,3 +177,4 @@ The CISO reports the measures to the management team after each annual training 
 | 1.0 | [TBD] | [TBD] | Initial procedure (generic) | [TBD] |
 | 1.1 | 2026-11-05 | Claude for the IMS Owner | Rewritten for Swedwise: when, where and how; Microsoft Forms and the training register in place of an LMS; engagement briefing; phishing simulation and the security mailbox listed as not yet in place | [TBD – CEO] |
 | 1.1 | 2026-11-16 | Jonas Kallin, CEO | Approved for use | Jonas Kallin, CEO |
+| 1.2 | 2026-11-30 | IMS Owner | The CISO role is held by the COO, decided by the CEO 2026-11-29; no other change. Version 1.1 stays in force until this version is approved | — |

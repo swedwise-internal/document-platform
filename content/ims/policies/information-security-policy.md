@@ -2,14 +2,12 @@
 document_id: SW-ISMS-POL-001
 title: Information Security Policy
 doc_type: policy
-version: "1.2"
-status: approved
+version: "1.3"
+status: draft
 classification: internal
 owner: CISO
-effective_date: "2026-11-17"
-review_date: "2027-11-17"
-approved_by: "Jonas Kallin, CEO"
-approved_date: "2026-11-17"
+effective_date: "[TBD]"
+review_date: "[TBD]"
 standard:
   - ISO 27001
 required_for_certification: true
@@ -221,7 +219,7 @@ Cryptographic standards and key management practices follow industry best practi
 
 ### Chief Information Security Officer (CISO)
 
-**Held by**: COO (proposed) (SW-ISMS-ROLE-001; SW-IMS-MAN-005 4.1.2). Who holds the job is recorded in the HR and identity records.
+**Held by**: COO (decided by the CEO 2026-11-29) (SW-ISMS-ROLE-001; SW-IMS-MAN-005 4.1.2). Who holds the job is recorded in the HR and identity records.
 
 Responsibilities:
 - Overall accountability for information security management
@@ -367,6 +365,7 @@ This policy is:
 | 1.1 | 2026-11-02 | IMS Owner | Section 7: Storskogen group policies (2024-11-06) take precedence; a deviation from a group policy needs a written Storskogen board decision; local exceptions cover only Swedwise's additional rules | — |
 | 1.2 | 2026-11-16 | IMS Owner | Filled in for Swedwise: all placeholders replaced | — |
 | 1.2 | 2026-11-17 | Jonas Kallin, CEO | Approved for use (retention schedule and log retention set as built) | Jonas Kallin, CEO |
+| 1.3 | 2026-11-30 | IMS Owner | The CISO role is held by the COO, decided by the CEO 2026-11-29; no other change. Version 1.2 stays in force until this version is approved | — |
 
 **Next Review Date**: 12 months from the effective date
 

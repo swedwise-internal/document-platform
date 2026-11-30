@@ -2,14 +2,12 @@
 document_id: SW-ISMS-PRO-015
 title: Penetration Testing Procedure
 doc_type: procedure
-version: "1.1"
-status: approved
+version: "1.2"
+status: draft
 classification: internal
 owner: CISO
-effective_date: "2026-11-16"
-review_date: "2027-11-16"
-approved_by: "Jonas Kallin, CEO"
-approved_date: "2026-11-16"
+effective_date: "[TBD]"
+review_date: "[TBD]"
 standard:
   - ISO 27001
 related_documents:
@@ -58,7 +56,7 @@ how findings are fixed and proven. It meets:
 
 | Role | Responsibility |
 |---|---|
-| **CISO** (the COO, proposed) | Owns the test: scope, provider, rules of engagement, follow-up and the attestation. |
+| **CISO** (the COO) | Owns the test: scope, provider, rules of engagement, follow-up and the attestation. |
 | **CEO** | Signs the written authorisation. |
 | **IT Manager** (the COO) | Provides the test account and computer, watches the test window, removes test access afterwards. |
 | **System owners** | Agree before anything they own is in scope; fix findings in their systems. |
@@ -148,3 +146,4 @@ retest status.
 | 1.0 | 2026-11-05 | Claude for the IMS Owner | New: annual external and assumed-breach test, exclusions, provider choice, rules of engagement, remediation, retest and attestation; for the commitment to Salesforce (TPSD-3520) | [TBD – CEO] |
 | 1.1 | 2026-11-09 | Claude for the IMS Owner | The first request for quotation linked (CompanyIT `docs/security/penetration-test-rfq.md`, 2026-11-09) | [TBD – CEO] |
 | 1.1 | 2026-11-16 | Jonas Kallin, CEO | Approved for use | Jonas Kallin, CEO |
+| 1.2 | 2026-11-30 | IMS Owner | The CISO role is held by the COO, decided by the CEO 2026-11-29; no other change. Version 1.1 stays in force until this version is approved | — |
