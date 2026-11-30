@@ -48,7 +48,7 @@ this programme, it is a draft proposal.
 |---|---|---|
 | Process register (26 processes, owners as jobs) | Nexta `docs/management-system/processes.json` | Measured 2026-10-28; owners settled 2026-10-29 (CISO and communication owner still proposed) |
 | Clause coverage | Nexta `docs/management-system/coverage-iso-harmonized-structure.json` | 15 of 26 Harmonized Structure clauses described, 11 partly, 0 met |
-| Units and headcount | CompanyIT `declarations/organisation.toml`, `jobs.toml`; Entra 2026-10-19 | Professional Services 50, Sales 6, Operations 3, Finance 2; CEO, business developer and HR sit outside the units |
+| Units and headcount | CompanyIT `declarations/organisation.toml`, `jobs.toml`; Entra, enabled member accounts by department and employee type, 2026-11-30 | Professional Services 24 employees and 9 subcontractors, Sales 5, Operations 2, Finance 2; CEO, business developer and HR sit outside the units (12 accounts carry no department) |
 | Risk register | SW-IMS-REG-001 | Template only; no assessed risks. The risk ratings below are this programme's own judgement and must be re-checked once the register is filled |
 | Previous audits and nonconformities | — | None (first cycle) |
 | Auditor pool | SW-IMS-TRN-005, SW-IMS-ROLE-002 | No trained internal auditor yet |
@@ -109,15 +109,15 @@ Read across: may an auditor from the row's unit audit processes owned by the col
 
 | Auditor's unit ↓ / Owner's unit → | Top management (7) | Operations (18) | Professional Services (10) | Sales & Marketing (7) | Finance (4) | HR (3) |
 |---|---|---|---|---|---|---|
-| **Professional Services** (50 people) | Second auditor only, beside an external lead | Yes | **No** | Yes, except a presale consultant on sampled deals | Yes | Yes |
-| **Sales & Marketing** (6) | Second auditor only, beside an external lead | Yes | Yes, except account managers on hand-overs they took part in | **No** | Yes | Yes |
+| **Professional Services** (24 employees, 9 subcontractors) | Second auditor only, beside an external lead | Yes | **No** | Yes, except a presale consultant on sampled deals | Yes | Yes |
+| **Sales & Marketing** (5) | Second auditor only, beside an external lead | Yes | Yes, except account managers on hand-overs they took part in | **No** | Yes | Yes |
 | **Operations** (3; not the COO) | No | **No** | Not project delivery or customer onboarding (project managers and the Head of PMO perform them); not support-and-incidents (its incident procedure is the CISO's, proposed COO); yes for competence-and-training and resource-allocation | Yes | Yes | Yes |
 | **Finance** (2) | No | Yes | Yes | Yes | **No** | Yes |
 | **HR / People & Culture** | No | Yes | Yes, except competence-and-training (HR takes part in the training record) | Yes | Yes | **No** |
 | **Business developer** (reports to the CEO) | No | Yes | Yes | Yes, except deals they worked on | Yes | Yes |
 | **External auditor** | Yes | Yes | Yes | Yes | Yes | Yes |
 
-**Professional Services is the main source of auditors.** It has 50 people and owns 10 of the 49 processes, so
+**Professional Services is the main source of auditors.** It has 24 employees and 9 subcontractors and owns 10 of the 49 processes, so
 trained consultants can take part in audits of 39 of them (all but its own ten), and lead
 32 (the seven top-management processes need an external lead). The ten Professional Services
 processes need auditors from Sales & Marketing, Finance, HR, the business developer or, for two of them,
@@ -158,7 +158,7 @@ lead more than four [to confirm: limit] so that consulting work is not crowded o
 | 15 | account-management | CCO | Low | No procedure. Records in HubSpot and the hub's customer register | A-2027-06 (Q2) |
 | 16 | partners-and-vendors | CCO | Medium | No procedure. Partners and vendors (OpenText, Salesforce and others) shape what we sell and how customer information is handled. The policies do not yet separate partners from ordinary suppliers | A-2027-06 (Q2) |
 | 17 | customer-onboarding | CSO | Medium | Steps exist in SW-QMS-PRO-001 section 6.3. Audited together with project delivery | A-2027-04 (Q2), A-2027-15 (Q4) |
-| 18 | project-delivery | CSO | **High** | The core of the business: 50 consultants and most of the revenue. The manual says `[TBD]`, and SW-QMS-PRO-001 covers the consulting lifecycle only in part | A-2027-04 (Q2), A-2027-15 (Q4) |
+| 18 | project-delivery | CSO | **High** | The central customer delivery process. The manual says `[TBD]`, and SW-QMS-PRO-001 covers the consulting lifecycle only in part | A-2027-04 (Q2), A-2027-15 (Q4) |
 | 19 | saas-service-delivery | CSO | Future | Own customer SaaS is future (the CEO 2026-11-29); internal Azure and Matrix operation is audited under it-infrastructure. Rated and planned when a customer service goes live | — |
 | 20 | support-and-incidents | CSO | **High** | Customer-facing. Its procedure SW-QMS-PRO-003 is a draft, and it points to a security incident procedure that another owner (CISO) holds | A-2027-05 (Q2), A-2027-16 (Q4) |
 | 21 | competence-and-training | CSO | Medium | Training records are the evidence for clause 7.2 and 7.3 across the whole company | A-2027-08 (Q3) |
@@ -273,6 +273,7 @@ change of scope. The programme's own results are measured in SW-IMS-REG-008 (KPI
 | 1.0 | 2026-10-29 | IMS Owner (drafted in session) | First audit programme: 26 processes, 16 audits, independence rules, readiness audit |
 | 1.0 (revised draft) | 2026-11-30 | IMS Owner (drafted in session) | All 49 processes of the register: 23 added to the existing 16 audits by owner unit, the two customer SaaS processes future (the CEO 2026-11-29), CISO = COO decided, document-control risk restated as measured |
 | 1.0 (revised draft) | 2026-11-30 | IMS Owner (drafted in session) | Existing draft procedures named in rows 20, 22, 23 and 24; xECM registration stated as not verified; how A-2027-06 and A-2027-13 are sampled; timing against certification open |
+| 1.0 (revised draft) | 2026-11-30 | IMS Owner (drafted in session) | Headcount re-measured in Entra (Professional Services 24 employees and 9 subcontractors, not 50); unverified revenue share removed from project-delivery |
 
 ---
 
