@@ -79,7 +79,7 @@ SW-IMS-PRO-003 section 6.1 requires all processes to be audited in each cycle.
    project managers (Operations) run project delivery, which the CSO owns, so they do not audit project
    delivery or customer onboarding. A consultant who did presale on a deal does not audit sales records that
    include that deal.
-3. **The COO does not audit.** The COO is the IMS Owner, owns 8 of the 26 processes (and is the CISO),
+3. **The COO does not audit.** The COO is the IMS Owner, owns 18 of the 49 processes (and is the CISO),
    and manages this programme. SW-IMS-PRO-003 section 5.2 already bars the IMS Owner from auditing document
    control and the overall IMS.
 4. **The CEO does not audit.** The CEO chairs the management review and owns the top-management processes.
@@ -94,20 +94,20 @@ SW-IMS-PRO-003 section 6.1 requires all processes to be audited in each cycle.
 
 | Owner's unit | Owner job(s) | Processes | Count |
 |---|---|---|---|
-| Top management (no unit) | CEO | strategic-planning, management-review, communication (owner proposed) | 3 |
-| Operations | COO | risk-management, context-and-interested-parties, compliance-obligations, monitoring-and-measurement, internal-audit, nonconformity-and-corrective-action, document-control, it-infrastructure | 8 |
-| Operations | COO (Quality Lead) | continual-improvement, customer-feedback | 2 |
-| Professional Services | CSO | customer-onboarding, project-delivery, saas-service-delivery, support-and-incidents, competence-and-training, resource-allocation | 6 |
-| Sales & Marketing | CCO | sales, account-management, partners-and-vendors | 3 |
-| Finance | CFO | invoicing-and-finance, procurement-and-suppliers, emergency-preparedness | 3 |
-| HR / People & Culture (no unit, reports to the CEO) | HR / People & Culture | hr-management | 1 |
-| | | **Total** | **26** |
+| Top management (no unit) | CEO | strategic-planning, management-review, communication, authorities-and-mandates, corporate-governance, engagement-and-organisational-health, work-environment | 7 |
+| Operations | COO | risk-management, context-and-interested-parties, compliance-obligations, monitoring-and-measurement, internal-audit, nonconformity-and-corrective-action, document-control, it-infrastructure, internal-it-support, information-and-records, physical-security, ai-use, business-travel-and-safety, internal-initiatives, saas-operations (future) | 15 |
+| Operations | COO (Quality Lead) | continual-improvement, customer-feedback, quality-control | 3 |
+| Professional Services | CSO | customer-onboarding, project-delivery, saas-service-delivery (future), support-and-incidents, competence-and-training, resource-allocation, delivery-portfolio, delivery-to-support-handover, service-orders-and-minor-changes, support-knowledge-and-problems | 10 |
+| Sales & Marketing | CCO | sales, account-management, partners-and-vendors, demand-generation, market-and-customer-needs, customer-relationship-risk, licence-business | 7 |
+| Finance | CFO | invoicing-and-finance, procurement-and-suppliers, emergency-preparedness, liquidity | 4 |
+| HR / People & Culture (no unit, reports to the CEO) | HR / People & Culture | hr-management, absence-and-rehabilitation, salary-terms-and-benefits | 3 |
+| | | **Total** (the process register, 2026-11-30) | **49** |
 
 ### 4.3 Which units may audit which
 
 Read across: may an auditor from the row's unit audit processes owned by the column's unit?
 
-| Auditor's unit ↓ / Owner's unit → | Top management (3) | Operations (10) | Professional Services (6) | Sales & Marketing (3) | Finance (3) | HR (1) |
+| Auditor's unit ↓ / Owner's unit → | Top management (7) | Operations (18) | Professional Services (10) | Sales & Marketing (7) | Finance (4) | HR (3) |
 |---|---|---|---|---|---|---|
 | **Professional Services** (50 people) | Second auditor only, beside an external lead | Yes | **No** | Yes, except a presale consultant on sampled deals | Yes | Yes |
 | **Sales & Marketing** (6) | Second auditor only, beside an external lead | Yes | Yes, except account managers on hand-overs they took part in | **No** | Yes | Yes |
@@ -117,9 +117,9 @@ Read across: may an auditor from the row's unit audit processes owned by the col
 | **Business developer** (reports to the CEO) | No | Yes | Yes | Yes, except deals they worked on | Yes | Yes |
 | **External auditor** | Yes | Yes | Yes | Yes | Yes | Yes |
 
-**Professional Services is the main source of auditors.** It has 50 people and owns only 6 processes, so
-trained consultants can take part in audits of 20 of the 26 processes (all but its own six), and lead
-17 of them (the three top-management processes need an external lead). The six Professional Services
+**Professional Services is the main source of auditors.** It has 50 people and owns 10 of the 49 processes, so
+trained consultants can take part in audits of 39 of them (all but its own ten), and lead
+32 (the seven top-management processes need an external lead). The ten Professional Services
 processes need auditors from Sales & Marketing, Finance, HR, the business developer or, for two of them,
 Operations.
 
@@ -143,14 +143,14 @@ lead more than four [to confirm: limit] so that consulting work is not crowded o
 |---|---|---|---|---|---|
 | 1 | strategic-planning | CEO | Medium | Sets the objectives everything else is measured against. It has no procedure of its own, but its outputs are few and easy to sample | A-2027-13 (Q4) |
 | 2 | management-review | CEO | Medium | Has never been held. The audit can only find records after the first reviews (Q1 and Q3) | A-2027-13 (Q4) |
-| 3 | communication | CEO (proposed) | Low | Owner only proposed. Little direct customer or security exposure | A-2027-13 (Q4) |
+| 3 | communication | CEO | Low | Little direct customer or security exposure | A-2027-13 (Q4) |
 | 4 | risk-management | COO | Medium | The risk register is a template with no assessed risks, and certification Stage 1 looks for it early. Rated Medium rather than High because the readiness audit already checks that it has started | A-2027-02 (Q1) |
 | 5 | context-and-interested-parties | COO | Medium | The scope still names one SaaS service hosted at Entiros and the 2015 editions. The interested parties register SW-IMS-REG-006 is a new draft (2026-10-29) with no review behind it | A-2027-02 (Q1) |
 | 6 | compliance-obligations | COO | Medium | GDPR and customer contract obligations are material. The compliance obligations register SW-IMS-REG-010 is drafted (2026-11-02); no evaluation of compliance is held yet | A-2027-02 (Q1) |
 | 7 | monitoring-and-measurement | COO | Medium | No KPI is measured today (see SW-IMS-REG-008). Audited late so a year of figures exists | A-2027-12 (Q4) |
 | 8 | internal-audit | COO | Medium | Can only be audited once this programme has run | A-2027-12 (Q4) |
 | 9 | nonconformity-and-corrective-action | COO | **High** | Two procedures described the same process; merged into SW-IMS-PRO-005 as a proposal on 2026-10-29, not yet confirmed. Every other audit's findings depend on it working | A-2027-01 (Q1, choice of procedure), A-2027-12 (Q4) |
-| 10 | document-control | COO | **High** | All 128 IMS documents are drafts with `[TBD]` dates, so nothing is controlled yet. A certification auditor looks here first | A-2027-01 (Q1 readiness), A-2027-09 (Q3) |
+| 10 | document-control | COO | **High** | Some IMS documents are approved in the source history, but none is registered in xECM or in the hub (test hub 2026-11-30: no registered policy or document version), so nothing is controlled in the system of record yet. A certification auditor looks here first | A-2027-01 (Q1 readiness), A-2027-09 (Q3) |
 | 11 | it-infrastructure | COO | **High** | Customer and employee information. ISO 27001 controls sit here. The owner is also the CISO, so there is no second line inside Operations | A-2027-03 (Q2), A-2027-14 (Q4) |
 | 12 | continual-improvement | COO | Low | Depends on records the other processes produce. The improvement register SW-IMS-REG-005 does not exist | A-2027-10 (Q3) |
 | 13 | customer-feedback | COO | Medium | No survey is run and the complaint register is a form only. It faces the customer | A-2027-10 (Q3) |
@@ -159,7 +159,7 @@ lead more than four [to confirm: limit] so that consulting work is not crowded o
 | 16 | partners-and-vendors | CCO | Medium | No procedure. Partners and vendors (OpenText, Salesforce and others) shape what we sell and how customer information is handled. The policies do not yet separate partners from ordinary suppliers | A-2027-06 (Q2) |
 | 17 | customer-onboarding | CSO | Medium | Steps exist in SW-QMS-PRO-001 section 6.3. Audited together with project delivery | A-2027-04 (Q2), A-2027-15 (Q4) |
 | 18 | project-delivery | CSO | **High** | The core of the business: 50 consultants and most of the revenue. The manual says `[TBD]`, and SW-QMS-PRO-001 covers the consulting lifecycle only in part | A-2027-04 (Q2), A-2027-15 (Q4) |
-| 19 | saas-service-delivery | CSO | Medium | Which SaaS services Swedwise runs today is not confirmed. The manual names one. Upgrade to High if the scope confirms live customer services | A-2027-05 (Q2) |
+| 19 | saas-service-delivery | CSO | Future | Own customer SaaS is future (the CEO 2026-11-29); internal Azure and Matrix operation is audited under it-infrastructure. Rated and planned when a customer service goes live | — |
 | 20 | support-and-incidents | CSO | **High** | Customer-facing, with no procedure of its own. It points to a security incident procedure that another owner (CISO) holds | A-2027-05 (Q2), A-2027-16 (Q4) |
 | 21 | competence-and-training | CSO | Medium | Training records are the evidence for clause 7.2 and 7.3 across the whole company | A-2027-08 (Q3) |
 | 22 | resource-allocation | CSO | Low | No procedure, but the hub's workload and resource plan hold the records | A-2027-08 (Q3) |
@@ -167,8 +167,31 @@ lead more than four [to confirm: limit] so that consulting work is not crowded o
 | 24 | procurement-and-suppliers | CFO | Medium | Only the supplier security assessment has a procedure | A-2027-07 (Q2) |
 | 25 | emergency-preparedness | CFO | Low | Office-based company, few records. The environmental part is audited with it | A-2027-11 (Q3) |
 | 26 | hr-management | HR | Medium | A policy and no procedure. Joiners and leavers drive access rights (ISO 27001) | A-2027-08 (Q3) |
+| 27 | authorities-and-mandates | CEO | Medium | Approval orders and authorities decide who may commit the company and approve IMS documents (SW-IMS-POL-002); the deputy CISO cover adds a time-limited mandate | A-2027-13 (Q4) |
+| 28 | corporate-governance | CEO | Low | Board and owner reporting under Storskogen's rules; few records, held by the board's own minutes | A-2027-13 (Q4) |
+| 29 | engagement-and-organisational-health | CEO | Low | Engagement measurement and follow-up; feeds competence and work environment | A-2027-13 (Q4) |
+| 30 | work-environment | CEO | Medium | Systematic work environment management is a legal obligation (SW-IMS-REG-010); no procedure of its own yet | A-2027-13 (Q4) |
+| 31 | internal-it-support | COO | Medium | Joiner, mover and leaver access and endpoint support carry ISO 27001 controls (SW-ISMS-PRO-012) | A-2027-03 (Q2) |
+| 32 | information-and-records | COO | Medium | Classification, retention and disposal (SW-ISMS-POL-007, SW-ISMS-POL-004); customer and personal data | A-2027-03 (Q2) |
+| 33 | physical-security | COO | Low | Three offices, keys and cards (SW-ISMS-POL-008); few incidents expected | A-2027-14 (Q4) |
+| 34 | ai-use | COO | Medium | AI policy and customer requirements on AI (CO-020 to CO-022); new process with a draft mandate (AI policy 1.1) | A-2027-14 (Q4) |
+| 35 | business-travel-and-safety | COO | Low | Travel is the largest measured environmental aspect (EA-03 to EA-05); audited with environmental performance | A-2027-11 (Q3) |
+| 36 | internal-initiatives | COO | Low | Internal projects and improvement initiatives; records in the hub | A-2027-10 (Q3) |
+| 37 | quality-control | COO | Medium | Quality objectives and follow-up of deliveries; the COO is Quality Lead (2026-11-29) | A-2027-10 (Q3) |
+| 38 | saas-operations | COO | Future | Own customer SaaS is future (the CEO 2026-11-29) | — |
+| 39 | delivery-portfolio | CSO | Medium | Prioritises the whole project portfolio (SW-QMS-PRO-006); audited with project delivery | A-2027-04 (Q2) |
+| 40 | delivery-to-support-handover | CSO | Medium | The hand-over decides what support knows and has agreed to (SW-QMS-PRO-001, SW-QMS-PRO-003) | A-2027-05 (Q2) |
+| 41 | service-orders-and-minor-changes | CSO | Low | Standard orders and small changes through change management (SW-IMS-PRO-008) | A-2027-05 (Q2) |
+| 42 | support-knowledge-and-problems | CSO | Low | Problem management and the knowledge base (SW-ISMS-PRO-011); audited with the support follow-up | A-2027-16 (Q4) |
+| 43 | demand-generation | CCO | Low | Marketing and lead qualification; records in HubSpot | A-2027-06 (Q2) |
+| 44 | market-and-customer-needs | CCO | Low | Market and customer needs feed the offering (clause 4.1, 4.2) | A-2027-06 (Q2) |
+| 45 | customer-relationship-risk | CCO | Medium | Serious customer escalations cross functions and can reach contract and security obligations | A-2027-06 (Q2) |
+| 46 | licence-business | CCO | Medium | Licence orders between partner and customer, with the invoice basis (SW-QMS-PRO-004, SW-QMS-PRO-007); errors reach customers and partners | A-2027-06 (Q2) |
+| 47 | liquidity | CFO | Medium | Cash flow forecast and liquidity risk (SW-IMS-PRO-014) | A-2027-07 (Q2) |
+| 48 | absence-and-rehabilitation | HR | Medium | Absence and rehabilitation hold health data (GDPR special category) and legal duties | A-2027-08 (Q3) |
+| 49 | salary-terms-and-benefits | HR | Medium | Payroll, pension and insurance terms; personal data and legal obligations (SW-IMS-REG-010) | A-2027-08 (Q3) |
 
-Count: 5 High, 16 Medium, 5 Low. That makes 16 audits, with the 5 High processes covered twice.
+Count: 5 High, 28 Medium, 14 Low and 2 future (not audited in 2027). That makes 16 audits, with the 5 High processes covered twice.
 
 ## 6. Programme 2027
 
@@ -179,22 +202,22 @@ take the whole audit. "Lead auditor" names the job the lead is drawn from, never
 |---|---|---|---|---|---|---|---|
 | **A-2027-01 Readiness audit** | Q1 (Feb) | document-control; roles and responsibilities across the IMS; the merged nonconformity procedure SW-IMS-PRO-005 in use | High | 4.4, 5.3, 7.5.1, 7.5.2, 7.5.3 | 9001, 14001, 27001 | Trained consultant, Professional Services; or external [to confirm] | Anyone in Operations; CEO |
 | A-2027-02 | Q1 (Mar) | risk-management, context-and-interested-parties, compliance-obligations | Medium | 4.1, 4.2, 4.3, 6.1 | 9001, 14001, 27001 | Trained consultant, Professional Services | Anyone in Operations; CEO |
-| A-2027-03 | Q2 | it-infrastructure (first) | High | 6.3, 7.1, 7.5.3, 8.1 (+ ISO 27001 Annex A sample) | 27001, 9001 | Trained consultant with IT security background, Professional Services | Anyone in Operations; CEO |
-| A-2027-04 | Q2 | project-delivery, customer-onboarding (first) | High / Medium | 7.1, 7.2, 8.1, 9.1 | 9001, 27001 | Trained auditor from Sales & Marketing, Finance, HR or the business developer | Professional Services; project managers and Head of PMO (Operations); account managers who made the sampled hand-overs |
-| A-2027-05 | Q2 | support-and-incidents (first), saas-service-delivery | High / Medium | 7.4, 8.1, 9.1, 10.2 | 9001, 27001 | Trained auditor from Sales & Marketing, Finance or HR | Professional Services; Operations (incident procedure owner) |
-| A-2027-06 | Q2 | sales, account-management, partners-and-vendors | Medium / Low | 6.1, 8.1, 9.1 | 9001, 27001 | Trained consultant, Professional Services (not presale on sampled deals) | Sales & Marketing; business developer for deals they worked on |
-| A-2027-07 | Q2 | invoicing-and-finance, procurement-and-suppliers | Medium | 7.1, 8.1, 9.1 | 9001, 14001, 27001 | Trained consultant, Professional Services; or Sales & Marketing auditor | Finance |
-| A-2027-08 | Q3 | competence-and-training, resource-allocation, hr-management | Medium / Low | 7.1, 7.2, 7.3 | 9001, 14001, 27001 | Trained auditor from Sales & Marketing or Finance | Professional Services; HR (owns hr-management) |
+| A-2027-03 | Q2 | it-infrastructure (first), internal-it-support, information-and-records | High / Medium | 6.3, 7.1, 7.5.3, 8.1 (+ ISO 27001 Annex A sample) | 27001, 9001 | Trained consultant with IT security background, Professional Services | Anyone in Operations; CEO |
+| A-2027-04 | Q2 | project-delivery, customer-onboarding (first), delivery-portfolio | High / Medium | 7.1, 7.2, 8.1, 9.1 | 9001, 27001 | Trained auditor from Sales & Marketing, Finance, HR or the business developer | Professional Services; project managers and Head of PMO (Operations); account managers who made the sampled hand-overs |
+| A-2027-05 | Q2 | support-and-incidents (first), delivery-to-support-handover, service-orders-and-minor-changes | High / Medium / Low | 7.4, 8.1, 9.1, 10.2 | 9001, 27001 | Trained auditor from Sales & Marketing, Finance or HR | Professional Services; Operations (incident procedure owner) |
+| A-2027-06 | Q2 | sales, account-management, partners-and-vendors, demand-generation, market-and-customer-needs, customer-relationship-risk, licence-business | Medium / Low | 6.1, 8.1, 9.1 | 9001, 27001 | Trained consultant, Professional Services (not presale on sampled deals) | Sales & Marketing; business developer for deals they worked on |
+| A-2027-07 | Q2 | invoicing-and-finance, procurement-and-suppliers, liquidity | Medium | 7.1, 8.1, 9.1 | 9001, 14001, 27001 | Trained consultant, Professional Services; or Sales & Marketing auditor | Finance |
+| A-2027-08 | Q3 | competence-and-training, resource-allocation, hr-management, absence-and-rehabilitation, salary-terms-and-benefits | Medium / Low | 7.1, 7.2, 7.3 | 9001, 14001, 27001 | Trained auditor from Sales & Marketing or Finance | Professional Services; HR (owns hr-management) |
 | A-2027-09 | Q3 | document-control (follow-up) | High | 7.5.1, 7.5.2, 7.5.3 | 9001, 14001, 27001 | Trained consultant, Professional Services (a different one from A-2027-01 where possible) | Operations; CEO |
-| A-2027-10 | Q3 | customer-feedback, continual-improvement | Medium / Low | 9.1, 10.1 | 9001 | Trained consultant, Professional Services | Operations |
-| A-2027-11 | Q3 | emergency-preparedness and environmental performance (aspects, travel, equipment) | Low | 6.1, 8.1, 9.1 | 14001, 27001 | Trained consultant, Professional Services | Finance (CFO is owner and Environmental Lead) |
+| A-2027-10 | Q3 | customer-feedback, continual-improvement, quality-control, internal-initiatives | Medium / Low | 9.1, 10.1 | 9001 | Trained consultant, Professional Services | Operations |
+| A-2027-11 | Q3 | emergency-preparedness, business-travel-and-safety and environmental performance (aspects, travel, equipment) | Low | 6.1, 8.1, 9.1 | 14001, 27001 | Trained consultant, Professional Services | Finance (CFO is owner and Environmental Lead); Operations (owns business-travel-and-safety) |
 | A-2027-12 | Q4 | internal-audit, monitoring-and-measurement, nonconformity-and-corrective-action (follow-up) | Medium / High | 9.1, 9.2.1, 9.2.2, 10.2 | 9001, 14001, 27001 | External auditor proposed (audits the IMS Owner's own management of the system); otherwise a trained consultant who has not led a 2027 audit | Operations; anyone who led a 2027 audit being sampled |
-| A-2027-13 | Q4 | strategic-planning, management-review, communication | Medium / Low | 5.1, 5.2, 6.2, 7.4, 9.3.1, 9.3.2, 9.3.3 | 9001, 14001, 27001 | External auditor proposed, with a trained Professional Services or Sales auditor as second auditor | Operations (COO prepares the review); CEO |
-| A-2027-14 | Q4 | it-infrastructure (follow-up) | High | 6.3, 7.1, 8.1 (+ Annex A sample) | 27001 | Trained consultant, Professional Services (a different one from A-2027-03 where possible) | Operations |
+| A-2027-13 | Q4 | strategic-planning, management-review, communication, authorities-and-mandates, corporate-governance, engagement-and-organisational-health, work-environment | Medium / Low | 5.1, 5.2, 6.2, 7.4, 9.3.1, 9.3.2, 9.3.3 | 9001, 14001, 27001 | External auditor proposed, with a trained Professional Services or Sales auditor as second auditor | Operations (COO prepares the review); CEO |
+| A-2027-14 | Q4 | it-infrastructure (follow-up), physical-security, ai-use | High / Medium / Low | 6.3, 7.1, 8.1 (+ Annex A sample) | 27001 | Trained consultant, Professional Services (a different one from A-2027-03 where possible) | Operations |
 | A-2027-15 | Q4 | project-delivery, customer-onboarding (follow-up) | High | 8.1, 9.1, 10.2 | 9001 | Trained auditor from Sales & Marketing, Finance, HR or the business developer | As A-2027-04 |
-| A-2027-16 | Q4 | support-and-incidents (follow-up) | High | 8.1, 9.1, 10.2 | 9001, 27001 | Trained auditor from Sales & Marketing, Finance or HR | As A-2027-05 |
+| A-2027-16 | Q4 | support-and-incidents (follow-up), support-knowledge-and-problems | High / Low | 8.1, 9.1, 10.2 | 9001, 27001 | Trained auditor from Sales & Marketing, Finance or HR | As A-2027-05 |
 
-**Coverage check.** All 26 processes appear at least once. All 26 assessable Harmonized Structure clauses
+**Coverage check.** All 47 processes in the 2027 scope appear at least once; the two customer SaaS processes are future and are planned when a service goes live. All 26 assessable Harmonized Structure clauses
 are covered at least once: 4.1–4.4, 5.1–5.3, 6.1–6.3, 7.1–7.4, 7.5.1–7.5.3, 8.1, 9.1, 9.2.1, 9.2.2,
 9.3.1–9.3.3, 10.1, 10.2.
 
@@ -244,6 +267,7 @@ change of scope. The programme's own results are measured in SW-IMS-REG-008 (KPI
 | Version | Date | Author | Changes |
 |---|---|---|---|
 | 1.0 | 2026-10-29 | IMS Owner (drafted in session) | First audit programme: 26 processes, 16 audits, independence rules, readiness audit |
+| 1.0 (revised draft) | 2026-11-30 | IMS Owner (drafted in session) | All 49 processes of the register: 23 added to the existing 16 audits by owner unit, the two customer SaaS processes future (the CEO 2026-11-29), CISO = COO decided, document-control risk restated as measured |
 
 ---
 
