@@ -158,7 +158,7 @@ lead more than four [to confirm: limit] so that consulting work is not crowded o
 | 15 | account-management | CCO | Low | No procedure. Records in HubSpot and the hub's customer register | A-2027-06 (Q2) |
 | 16 | partners-and-vendors | CCO | Medium | No procedure. Partners and vendors (OpenText, Salesforce and others) shape what we sell and how customer information is handled. The policies do not yet separate partners from ordinary suppliers | A-2027-06 (Q2) |
 | 17 | customer-onboarding | CSO | Medium | Steps exist in SW-QMS-PRO-001 section 6.3. Audited together with project delivery | A-2027-04 (Q2), A-2027-15 (Q4) |
-| 18 | project-delivery | CSO | **High** | The central customer delivery process. The manual says `[TBD]`, and SW-QMS-PRO-001 covers the consulting lifecycle only in part | A-2027-04 (Q2), A-2027-15 (Q4) |
+| 18 | project-delivery | CSO | **High** | The central customer delivery process: consulting time was 39 % of revenue in 2025 and 36 % in January–November 2026 (Fortnox vouchers in Nexta, accounts 3011, 3511, 3992). The manual says `[TBD]`, and SW-QMS-PRO-001 covers the consulting lifecycle only in part | A-2027-04 (Q2), A-2027-15 (Q4) |
 | 19 | saas-service-delivery | CSO | Future | Own customer SaaS is future (the CEO 2026-11-29); internal Azure and Matrix operation is audited under it-infrastructure. Rated and planned when a customer service goes live | — |
 | 20 | support-and-incidents | CSO | **High** | Customer-facing. Its procedure SW-QMS-PRO-003 is a draft, and it points to a security incident procedure that another owner (CISO) holds | A-2027-05 (Q2), A-2027-16 (Q4) |
 | 21 | competence-and-training | CSO | Medium | Training records are the evidence for clause 7.2 and 7.3 across the whole company | A-2027-08 (Q3) |
@@ -186,12 +186,12 @@ lead more than four [to confirm: limit] so that consulting work is not crowded o
 | 43 | demand-generation | CCO | Low | Marketing and lead qualification; records in HubSpot | A-2027-06 (Q2) |
 | 44 | market-and-customer-needs | CCO | Low | Market and customer needs feed the offering (clause 4.1, 4.2) | A-2027-06 (Q2) |
 | 45 | customer-relationship-risk | CCO | Medium | Serious customer escalations cross functions and can reach contract and security obligations | A-2027-06 (Q2) |
-| 46 | licence-business | CCO | Medium | Licence orders between partner and customer, with the invoice basis (SW-QMS-PRO-004, SW-QMS-PRO-007); errors reach customers and partners | A-2027-06 (Q2) |
+| 46 | licence-business | CCO | **High** | The largest revenue stream: licences were 60 % of revenue in 2025 and 61 % in January–November 2026 (Fortnox vouchers in Nexta, accounts 3309, 3311, 3512, 3990). Orders between partner and customer with the invoice basis (SW-QMS-PRO-004, SW-QMS-PRO-007); errors reach customers and partners | A-2027-06 (Q2), A-2027-17 (Q4) |
 | 47 | liquidity | CFO | Medium | Cash flow forecast and liquidity risk (SW-IMS-PRO-014) | A-2027-07 (Q2) |
 | 48 | absence-and-rehabilitation | HR | Medium | Absence and rehabilitation hold health data (GDPR special category) and legal duties | A-2027-08 (Q3) |
 | 49 | salary-terms-and-benefits | HR | Medium | Payroll, pension and insurance terms; personal data and legal obligations (SW-IMS-REG-010) | A-2027-08 (Q3) |
 
-Count: 5 High, 28 Medium, 14 Low and 2 future (not audited in 2027). That makes 16 audits, with the 5 High processes covered twice.
+Count: 6 High, 27 Medium, 14 Low and 2 future (not audited in 2027). That makes 17 audits, with the 6 High processes covered twice.
 
 ## 6. Programme 2027
 
@@ -205,7 +205,7 @@ take the whole audit. "Lead auditor" names the job the lead is drawn from, never
 | A-2027-03 | Q2 | it-infrastructure (first), internal-it-support, information-and-records | High / Medium | 6.3, 7.1, 7.5.3, 8.1 (+ ISO 27001 Annex A sample) | 27001, 9001 | Trained consultant with IT security background, Professional Services | Anyone in Operations; CEO |
 | A-2027-04 | Q2 | project-delivery, customer-onboarding (first), delivery-portfolio | High / Medium | 7.1, 7.2, 8.1, 9.1 | 9001, 27001 | Trained auditor from Sales & Marketing, Finance, HR or the business developer | Professional Services; project managers and Head of PMO (Operations); account managers who made the sampled hand-overs |
 | A-2027-05 | Q2 | support-and-incidents (first), delivery-to-support-handover, service-orders-and-minor-changes | High / Medium / Low | 7.4, 8.1, 9.1, 10.2 | 9001, 27001 | Trained auditor from Sales & Marketing, Finance or HR | Professional Services; Operations (incident procedure owner) |
-| A-2027-06 | Q2 | sales, account-management, partners-and-vendors, demand-generation, market-and-customer-needs, customer-relationship-risk, licence-business | Medium / Low | 6.1, 8.1, 9.1 | 9001, 27001 | Trained consultant, Professional Services (not presale on sampled deals) | Sales & Marketing; business developer for deals they worked on |
+| A-2027-06 | Q2 | sales, account-management, partners-and-vendors, demand-generation, market-and-customer-needs, customer-relationship-risk, licence-business (first) | High / Medium / Low | 6.1, 8.1, 9.1 | 9001, 27001 | Trained consultant, Professional Services (not presale on sampled deals) | Sales & Marketing; business developer for deals they worked on |
 | A-2027-07 | Q2 | invoicing-and-finance, procurement-and-suppliers, liquidity | Medium | 7.1, 8.1, 9.1 | 9001, 14001, 27001 | Trained consultant, Professional Services; or Sales & Marketing auditor | Finance |
 | A-2027-08 | Q3 | competence-and-training, resource-allocation, hr-management, absence-and-rehabilitation, salary-terms-and-benefits | Medium / Low | 7.1, 7.2, 7.3 | 9001, 14001, 27001 | Trained auditor from Sales & Marketing or Finance | Professional Services; HR (owns hr-management) |
 | A-2027-09 | Q3 | document-control (follow-up) | High | 7.5.1, 7.5.2, 7.5.3 | 9001, 14001, 27001 | Trained consultant, Professional Services (a different one from A-2027-01 where possible) | Operations; CEO |
@@ -216,6 +216,7 @@ take the whole audit. "Lead auditor" names the job the lead is drawn from, never
 | A-2027-14 | Q4 | it-infrastructure (follow-up), physical-security, ai-use | High / Medium / Low | 6.3, 7.1, 8.1 (+ Annex A sample) | 27001 | Trained consultant, Professional Services (a different one from A-2027-03 where possible) | Operations |
 | A-2027-15 | Q4 | project-delivery, customer-onboarding (follow-up) | High | 8.1, 9.1, 10.2 | 9001 | Trained auditor from Sales & Marketing, Finance, HR or the business developer | As A-2027-04 |
 | A-2027-16 | Q4 | support-and-incidents (follow-up), support-knowledge-and-problems | High / Low | 8.1, 9.1, 10.2 | 9001, 27001 | Trained auditor from Sales & Marketing, Finance or HR | As A-2027-05 |
+| A-2027-17 | Q4 | licence-business (follow-up) | High | 8.1, 8.2, 9.1 | 9001, 27001 | Trained consultant, Professional Services | Sales & Marketing; business developer for deals they worked on |
 
 **Audits with seven processes.** A-2027-06 is planned as one audit whose sample follows the customer chain from lead to licence and follow-up, with its own sample for customer relationship risk and partner responsibilities. A-2027-13 is planned as two review passes, each with its own time and sample: (1) strategic direction, authorities and the management review; (2) communication, work environment and organisational health. Each stays one audit only if the audit plan shows competence, independence and allotted time for both parts; otherwise it is split.
 
@@ -274,6 +275,7 @@ change of scope. The programme's own results are measured in SW-IMS-REG-008 (KPI
 | 1.0 (revised draft) | 2026-11-30 | IMS Owner (drafted in session) | All 49 processes of the register: 23 added to the existing 16 audits by owner unit, the two customer SaaS processes future (the CEO 2026-11-29), CISO = COO decided, document-control risk restated as measured |
 | 1.0 (revised draft) | 2026-11-30 | IMS Owner (drafted in session) | Existing draft procedures named in rows 20, 22, 23 and 24; xECM registration stated as not verified; how A-2027-06 and A-2027-13 are sampled; timing against certification open |
 | 1.0 (revised draft) | 2026-11-30 | IMS Owner (drafted in session) | Headcount re-measured in Entra (Professional Services 24 employees and 9 subcontractors, not 50); unverified revenue share removed from project-delivery |
+| 1.0 (revised draft) | 2026-11-30 | IMS Owner (drafted in session) | Revenue split read from the Fortnox vouchers in Nexta (licences 60–61 %, consulting 36–39 %): licence-business raised to High with a Q4 follow-up audit A-2027-17; project-delivery states its measured share |
 
 ---
 
