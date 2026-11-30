@@ -150,7 +150,7 @@ lead more than four [to confirm: limit] so that consulting work is not crowded o
 | 7 | monitoring-and-measurement | COO | Medium | No KPI is measured today (see SW-IMS-REG-008). Audited late so a year of figures exists | A-2027-12 (Q4) |
 | 8 | internal-audit | COO | Medium | Can only be audited once this programme has run | A-2027-12 (Q4) |
 | 9 | nonconformity-and-corrective-action | COO | **High** | Two procedures described the same process; merged into SW-IMS-PRO-005 as a proposal on 2026-10-29, not yet confirmed. Every other audit's findings depend on it working | A-2027-01 (Q1, choice of procedure), A-2027-12 (Q4) |
-| 10 | document-control | COO | **High** | Some IMS documents are approved in the source history, but none is registered in xECM or in the hub (test hub 2026-11-30: no registered policy or document version), so nothing is controlled in the system of record yet. A certification auditor looks here first | A-2027-01 (Q1 readiness), A-2027-09 (Q3) |
+| 10 | document-control | COO | **High** | Some IMS documents are approved in the source history, but none is registered in the hub (test hub 2026-11-30: no registered policy or document version) and no xECM version link is verified yet, so control in the system of record cannot be shown yet. A certification auditor looks here first | A-2027-01 (Q1 readiness), A-2027-09 (Q3) |
 | 11 | it-infrastructure | COO | **High** | Customer and employee information. ISO 27001 controls sit here. The owner is also the CISO, so there is no second line inside Operations | A-2027-03 (Q2), A-2027-14 (Q4) |
 | 12 | continual-improvement | COO | Low | Depends on records the other processes produce. The improvement register SW-IMS-REG-005 does not exist | A-2027-10 (Q3) |
 | 13 | customer-feedback | COO | Medium | No survey is run and the complaint register is a form only. It faces the customer | A-2027-10 (Q3) |
@@ -160,11 +160,11 @@ lead more than four [to confirm: limit] so that consulting work is not crowded o
 | 17 | customer-onboarding | CSO | Medium | Steps exist in SW-QMS-PRO-001 section 6.3. Audited together with project delivery | A-2027-04 (Q2), A-2027-15 (Q4) |
 | 18 | project-delivery | CSO | **High** | The core of the business: 50 consultants and most of the revenue. The manual says `[TBD]`, and SW-QMS-PRO-001 covers the consulting lifecycle only in part | A-2027-04 (Q2), A-2027-15 (Q4) |
 | 19 | saas-service-delivery | CSO | Future | Own customer SaaS is future (the CEO 2026-11-29); internal Azure and Matrix operation is audited under it-infrastructure. Rated and planned when a customer service goes live | — |
-| 20 | support-and-incidents | CSO | **High** | Customer-facing, with no procedure of its own. It points to a security incident procedure that another owner (CISO) holds | A-2027-05 (Q2), A-2027-16 (Q4) |
+| 20 | support-and-incidents | CSO | **High** | Customer-facing. Its procedure SW-QMS-PRO-003 is a draft, and it points to a security incident procedure that another owner (CISO) holds | A-2027-05 (Q2), A-2027-16 (Q4) |
 | 21 | competence-and-training | CSO | Medium | Training records are the evidence for clause 7.2 and 7.3 across the whole company | A-2027-08 (Q3) |
-| 22 | resource-allocation | CSO | Low | No procedure, but the hub's workload and resource plan hold the records | A-2027-08 (Q3) |
-| 23 | invoicing-and-finance | CFO | Medium | No procedure. Run in the hub and Fortnox. Errors reach customers directly | A-2027-07 (Q2) |
-| 24 | procurement-and-suppliers | CFO | Medium | Only the supplier security assessment has a procedure | A-2027-07 (Q2) |
+| 22 | resource-allocation | CSO | Low | The procedure SW-QMS-PRO-006 is a draft; the hub's workload and resource plan hold the records | A-2027-08 (Q3) |
+| 23 | invoicing-and-finance | CFO | Medium | The procedure SW-IMS-PRO-014 is a draft. Run in the hub and Fortnox. Errors reach customers directly | A-2027-07 (Q2) |
+| 24 | procurement-and-suppliers | CFO | Medium | The purchasing procedure SW-IMS-PRO-015 is a draft; the supplier security assessment has its own procedure | A-2027-07 (Q2) |
 | 25 | emergency-preparedness | CFO | Low | Office-based company, few records. The environmental part is audited with it | A-2027-11 (Q3) |
 | 26 | hr-management | HR | Medium | A policy and no procedure. Joiners and leavers drive access rights (ISO 27001) | A-2027-08 (Q3) |
 | 27 | authorities-and-mandates | CEO | Medium | Approval orders and authorities decide who may commit the company and approve IMS documents (SW-IMS-POL-002); the deputy CISO cover adds a time-limited mandate | A-2027-13 (Q4) |
@@ -217,6 +217,10 @@ take the whole audit. "Lead auditor" names the job the lead is drawn from, never
 | A-2027-15 | Q4 | project-delivery, customer-onboarding (follow-up) | High | 8.1, 9.1, 10.2 | 9001 | Trained auditor from Sales & Marketing, Finance, HR or the business developer | As A-2027-04 |
 | A-2027-16 | Q4 | support-and-incidents (follow-up), support-knowledge-and-problems | High / Low | 8.1, 9.1, 10.2 | 9001, 27001 | Trained auditor from Sales & Marketing, Finance or HR | As A-2027-05 |
 
+**Audits with seven processes.** A-2027-06 is planned as one audit whose sample follows the customer chain from lead to licence and follow-up, with its own sample for customer relationship risk and partner responsibilities. A-2027-13 is planned as two review passes, each with its own time and sample: (1) strategic direction, authorities and the management review; (2) communication, work environment and organisational health. Each stays one audit only if the audit plan shows competence, independence and allotted time for both parts; otherwise it is split.
+
+**Timing against certification.** The certification date is open (the CEO 2026-11-29: during 2027). The readiness audit, the first management review and the certification body's Stage 1 are aligned when the body and the date are chosen.
+
 **Coverage check.** All 47 processes in the 2027 scope appear at least once; the two customer SaaS processes are future and are planned when a service goes live. All 26 assessable Harmonized Structure clauses
 are covered at least once: 4.1–4.4, 5.1–5.3, 6.1–6.3, 7.1–7.4, 7.5.1–7.5.3, 8.1, 9.1, 9.2.1, 9.2.2,
 9.3.1–9.3.3, 10.1, 10.2.
@@ -268,6 +272,7 @@ change of scope. The programme's own results are measured in SW-IMS-REG-008 (KPI
 |---|---|---|---|
 | 1.0 | 2026-10-29 | IMS Owner (drafted in session) | First audit programme: 26 processes, 16 audits, independence rules, readiness audit |
 | 1.0 (revised draft) | 2026-11-30 | IMS Owner (drafted in session) | All 49 processes of the register: 23 added to the existing 16 audits by owner unit, the two customer SaaS processes future (the CEO 2026-11-29), CISO = COO decided, document-control risk restated as measured |
+| 1.0 (revised draft) | 2026-11-30 | IMS Owner (drafted in session) | Existing draft procedures named in rows 20, 22, 23 and 24; xECM registration stated as not verified; how A-2027-06 and A-2027-13 are sampled; timing against certification open |
 
 ---
 
