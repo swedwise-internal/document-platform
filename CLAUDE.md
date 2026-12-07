@@ -4,18 +4,8 @@
 
 ## Project Context
 
-**Company**: Swedwise AB
-**Tagline**: "Make Time For The Good"
-**Size**: ~35 employees across 3 offices (Karlstad HQ, Stockholm, Uddevalla)
-**Business**: Software licenses, consulting, and implementation projects for business-critical solutions
-**Target Market**: Large public and private organizations in the Nordic region
-**New Initiative**: SaaS offerings to meet procurement requirements
-
-### Key Challenges
-- Externally-focused workforce (consultants, sales)
-- Currently weak internal routines
-- Same resources handle consulting AND internal support/maintenance
-- Need to demonstrate quality, environmental, and security processes for public procurements
+**Company**: Swedwise AB. Company facts (size, offices, finance, metrics, stakeholders): ask Nexta Hub, CompanyIT or Docs (xECM), not this file.
+**Source of truth for IMS text:** Swedwise's governed documents live in Docs (xECM) and the compliance registers in Nexta Hub (owner 2026-12-02); this repository is the drafting and web platform for the IMS and SaaS documentation.
 
 ### Organizational Philosophy
 Swedwise operates as a "learning organization" following "The Machine" framework - emphasizing agility, autonomy, and continuous improvement rather than command-and-control hierarchy.
@@ -32,7 +22,7 @@ Swedwise operates as a "learning organization" following "The Machine" framework
 
 **Service**: OpenText Communications (Exstream) + Notifications as SaaS
 **Target**: High-volume communicators (public sector, financial services, utilities)
-**Infrastructure**: Swedish data center (Entiros AB), Kubernetes, multi-tenant
+**Infrastructure**: runs on the Matrix clusters (ask Matrix: MCP `matrix`)
 
 ### MVP Scope (Initial Launch)
 - Document generation (Communications/Exstream)
@@ -45,14 +35,6 @@ Swedwise operates as a "learning organization" following "The Machine" framework
 - eSign integration, AI personalization
 - PEPPOL/Lodiq integrations
 - Advanced analytics
-
-### Key Metrics
-| Metric | Target |
-|--------|--------|
-| Average Customer Price | 50,000 SEK/month |
-| Onboarding Project | 100,000 SEK |
-| Break-even | Month 18 (~June 2027) |
-| SLA Uptime | >= 99.9% |
 
 ## Web Application Platform
 
@@ -94,32 +76,7 @@ The IMS includes a Next.js web application with integrated LMS for document mana
 
 ### Monorepo Structure
 
-```
-iso-certification/
-├── apps/
-│   └── web/              # Next.js IMS/LMS web application
-├── content/
-│   ├── ims/              # IMS documentation (ISO certification)
-│   │   ├── policies/
-│   │   ├── procedures/
-│   │   ├── guidelines/
-│   │   ├── role-descriptions/
-│   │   ├── training/
-│   │   ├── forms/
-│   │   ├── registers/
-│   │   └── ims-manual/
-│   └── saas/             # SaaS service documentation
-│       ├── service-description/  # Service description sections
-│       ├── pricing/              # Pricing models, packages
-│       ├── onboarding/           # Customer onboarding docs
-│       ├── operations/           # Support, incident, change mgmt
-│       ├── sales-materials/      # Sales collateral
-│       └── training/             # Staff training materials
-├── packages/             # Shared code/utilities (future)
-├── docs/                 # Project documentation
-├── templates/            # Document templates
-└── reference/            # Reference materials
-```
+See `README.md` and `apps/web/ARCHITECTURE.md`; list the tree with `git ls-tree`.
 
 ### Content Repository Structure
 
@@ -164,13 +121,13 @@ Use these slash commands to switch between development contexts:
 - **Focus**: ISO 9001, 14001, 27001 certification documentation
 - **Content**: `content/ims/` (policies, procedures, guidelines, roles)
 - **Web Routes**: `/ims/*`
-- **Status**: Phase 2 complete (65 documents created)
+- **Status**: see `docs/plans/ims-plan.md` (the plan file is the status; do not copy counts here)
 
 ### SaaS Plan (`docs/plans/saas-plan.md`)
 - **Focus**: Swedwise Communications service documentation
 - **Content**: `content/saas/` (service docs, operations, sales)
 - **Web Routes**: `/saas/*`
-- **Status**: Phase 1 pending (documentation foundation)
+- **Status**: see `docs/plans/saas-plan.md`
 
 ### Plan Updates
 When completing tasks:
@@ -184,27 +141,25 @@ When completing tasks:
 
 ```bash
 # Document Generation
-/ims:generate-policy [topic]      # Generate a policy document
-/ims:generate-procedure [topic]   # Generate a procedure document
-/ims:generate-role [role-name]    # Generate a role description
+/generate-policy [topic]      # Generate a policy document
+/generate-procedure [topic]   # Generate a procedure document
+/generate-role [role-name]    # Generate a role description
 
 # Gap Analysis
-/ims:gap-analysis [standard]      # Analyze gaps against ISO standard
-/ims:control-mapping              # Map controls across standards
+/gap-analysis [standard]      # Analyze gaps against ISO standard
 
 # Training & LMS
-/ims:create-training [topic]      # Create training material
-/ims:create-course [course-id]    # Create LMS training course with assessments
-/ims:awareness-content            # Generate awareness content
+/create-training [topic]      # Create training material
+/create-course [course-id]    # Create LMS training course with assessments
 
 # Web Application
-/ims:webapp-scaffold [type]       # Scaffold web app (full|frontend-only|api-only)
-/ims:setup-content-repo [mode]    # Initialize content repo (full|migrate-existing|empty)
-/ims:render-document [path] [fmt] # Render Markdown to PDF/DOCX/HTML
+/webapp-scaffold [type]       # Scaffold web app (full|frontend-only|api-only)
+/setup-content-repo [mode]    # Initialize content repo (full|migrate-existing|empty)
+/render-document [path] [fmt] # Render Markdown to PDF/DOCX/HTML
 
 # Project Management
-/ims:project-status               # Review implementation status
-/ims:audit-checklist [standard]   # Generate audit preparation checklist
+/project-status               # Review implementation status
+/audit-checklist [standard]   # Generate audit preparation checklist
 ```
 
 ### SaaS Commands
@@ -373,12 +328,6 @@ training:
 - `/apps/web/src/` - Application source code
 - `/apps/web/prisma/` - Database schema
 
-### Reference Only (Read)
-- `../project-scaffolder/docs/Sample Documentation/` - Foxway ISMS example
-- `../project-scaffolder/docs/Context Documents/` - Swedwise context documents
-- `../project-scaffolder/docs/SaaS Draft/` - SaaS GTM documentation kit (comprehensive draft)
-- `../project-scaffolder/docs/SaaS Draft/OpenText Communications on SaaS Service Description*.pdf` - Service description template
-
 ## Verification
 
 ### After generating IMS documents:
@@ -393,7 +342,6 @@ training:
 cd apps/web
 npm run typecheck     # Verify TypeScript types
 npm run lint          # Check code style
-npm run test          # Run test suite
 npm run build         # Verify production build
 ```
 
@@ -435,45 +383,18 @@ The IMS integrates quality, environmental, and information security:
 
 ## Writing Style Guidelines
 
-- **Language**: English (all documentation)
+- **Language**: English (all documentation); Swedish only as a translation of the English source
 - **Tone**: Professional but accessible
 - **Audience**: Consider both internal staff and external auditors
 - **Clarity**: Avoid jargon; define technical terms
 - **Actionable**: Use active voice, clear instructions
 - **Consistent**: Follow established document templates
 
-## Key Stakeholders
-
-| Role | Responsibility |
-|------|---------------|
-| CEO | Overall IMS accountability |
-| CISO | Information security management |
-| Quality Lead | Quality management coordination |
-| Environmental Lead | Environmental management coordination |
-| Risk Manager | Risk assessment and treatment |
-| Department Heads | Implementation within their areas |
-
 ## Reference Materials
 
 ### External Documentation
 - MyST MD Guide: https://mystmd.org/guide (Markdown rendering inspiration)
 - unified ecosystem: https://unifiedjs.com/ (Markdown processing)
-
-### Project Documentation
-Located in `../project-scaffolder/docs/`:
-- `Sample Documentation/` - Foxway ISMS example (adapt, don't copy)
-- `Context Documents/` - Swedwise-specific context and drafts
-- `Context Documents/Draft ISMS content/` - Previous ISMS draft work
-- `Context Documents/Projektbeskrivning Swedwise SaaS GTM.pdf` - SaaS project description (Swedish)
-
-### SaaS Documentation
-Located in `../project-scaffolder/docs/SaaS Draft/`:
-- `service-definition/` - Service description drafts
-- `delivery-organization/` - Roles and process flows
-- `finance-and-pricing/` - Pricing strategy, cost model
-- `operations-and-maintenance/` - Operational procedures
-- `sales-and-marketing/` - Sales arguments, demo scripts
-- `OpenText Communications on SaaS Service Description*.pdf` - Professional service description template
 
 ## Important Notes
 
@@ -495,6 +416,6 @@ Located in `../project-scaffolder/docs/SaaS Draft/`:
 11. **MVP First**: Focus on core Communications + Notifications functionality; defer advanced features
 12. **Draft as Reference**: The SaaS Draft folder is comprehensive but too detailed for MVP; use as reference, not template
 13. **Service Description Format**: Follow the OpenText service description structure (10 sections)
-14. **Swedish/English**: Customer-facing materials in Swedish; technical documentation in English
+14. **Swedish/English**: English is the source; customer-facing materials are produced in Swedish as a translation of the English source
 15. **Pricing Clarity**: Use the established pricing model (base + modules + transactions)
 16. **SLA Commitments**: 99.9% uptime, 15 min initial response for critical incidents
