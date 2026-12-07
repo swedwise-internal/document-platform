@@ -24,7 +24,10 @@ FROM mermaid-live-editor-builder AS mermaid-dev
 
 ENTRYPOINT ["pnpm", "dev"]
 
-FROM nginx:1.28-alpine3.21 AS mermaid
+FROM docker.io/library/nginx:1.31-alpine3.24 AS mermaid
+
+# Pull the distribution's security fixes the base image was built before (openssl, brotli, nginx).
+RUN apk upgrade --no-cache
 
 COPY ./nginx.conf /etc/nginx/conf.d/default.conf
 COPY --from=mermaid-live-editor-builder /app/docs /usr/share/nginx/html

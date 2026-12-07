@@ -1,5 +1,5 @@
 # ── Stage 1: build ────────────────────────────────────────────────────────────
-FROM node:20-slim AS builder
+FROM docker.io/library/node:22-trixie-slim AS builder
 WORKDIR /app
 ENV PUPPETEER_SKIP_DOWNLOAD=true
 
@@ -21,7 +21,7 @@ RUN mkdir -p public
 RUN npm run build
 
 # ── Stage 2: production runtime ───────────────────────────────────────────────
-FROM node:20-slim AS runner
+FROM docker.io/library/node:22-trixie-slim AS runner
 WORKDIR /app
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
@@ -34,6 +34,9 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     libxss1 \
     git \
     && rm -rf /var/lib/apt/lists/*
+
+# The runtime is `node server.js`; the package manager ships bundled third-party code (cross-spawn) the app never runs.
+RUN rm -rf /usr/local/lib/node_modules/npm /usr/local/lib/node_modules/corepack /usr/local/bin/npm /usr/local/bin/npx /usr/local/bin/corepack
 
 ENV NODE_ENV=production
 ENV NEXT_TELEMETRY_DISABLED=1
